@@ -1,0 +1,7007 @@
+[
+  {
+    "id": 1,
+    "name": "心肌棕黄色萎缩",
+    "category": "大体标本",
+    "slide_num": 4,
+    "images": [
+      "gross_image4.jpg",
+      "gross_image5.jpg"
+    ],
+    "key_features": [
+      "萎缩",
+      "心脏变硬变尖",
+      "表面冠状动脉弯曲",
+      "此例还有动脉粥样硬化"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 2,
+    "name": "肾盂积水",
+    "category": "大体标本",
+    "slide_num": 5,
+    "images": [
+      "gross_image6.jpg",
+      "gross_image7.jpg"
+    ],
+    "key_features": [
+      "肾变大",
+      "髓质分界不清",
+      "肾盂肾盏高度扩张成囊状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 3,
+    "name": "高血压心脏病向心性肥大",
+    "category": "大体标本",
+    "slide_num": 6,
+    "images": [
+      "gross_image8.jpg",
+      "gross_image9.jpg"
+    ],
+    "key_features": [
+      "心肌肥厚",
+      "心脏体积大，心尖钝园，重量增",
+      "左心室肥大，乳头肌增粗",
+      "心腔扩张",
+      "瓣膜无",
+      "病变"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 4,
+    "name": "肾水肿",
+    "category": "大体标本",
+    "slide_num": 7,
+    "images": [
+      "gross_image10.jpg"
+    ],
+    "key_features": [
+      "肾体积变大，被膜紧张，苍白浑浊",
+      "皮质增厚肿胀",
+      "皮髓质分界不清",
+      "如水煮",
+      "血管下陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 5,
+    "name": "脂肪肝",
+    "category": "大体标本",
+    "slide_num": 8,
+    "images": [
+      "gross_image11.jpg"
+    ],
+    "key_features": [
+      "肝体积变大，包膜紧张，前缘变钝",
+      "切片外翻",
+      "发黄油腻感",
+      "小叶结构清楚，血管下陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 6,
+    "name": "脾包膜玻璃样变",
+    "category": "大体标本",
+    "slide_num": 10,
+    "images": [
+      "gross_image14.jpg",
+      "gross_image15.jpg"
+    ],
+    "key_features": [
+      "包膜增厚灰白色",
+      "半透明毛玻璃状",
+      "质地硬，糖衣脾"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 7,
+    "name": "局灶型肺结核",
+    "category": "大体标本",
+    "slide_num": 11,
+    "images": [
+      "gross_image16.jpg",
+      "gross_image17.jpg"
+    ],
+    "key_features": [
+      "钙化病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 8,
+    "name": "肾凝固性坏死",
+    "category": "大体标本",
+    "slide_num": 13,
+    "images": [
+      "gross_image18.jpg"
+    ],
+    "key_features": [
+      "切面",
+      "包膜楔形病灶",
+      "境界清楚，朝向肾门",
+      "肾表面不规则凹陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 9,
+    "name": "脾贫血性坏死",
+    "category": "大体标本",
+    "slide_num": 14,
+    "images": [
+      "gross_image19.jpg",
+      "gross_image20.jpg"
+    ],
+    "key_features": [
+      "灰白色三角形坏死灶",
+      "界限清楚，周围有棕黄色条带围绕"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 10,
+    "name": "肠系膜淋巴结核",
+    "category": "大体标本",
+    "slide_num": 15,
+    "images": [
+      "gross_image21.jpg",
+      "gross_image22.jpg"
+    ],
+    "key_features": [
+      "肿大",
+      "淋巴结互相黏连",
+      "坏死区",
+      "域多，黄白色，片状成奶酪"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 11,
+    "name": "脑脓肿",
+    "category": "大体标本",
+    "slide_num": 16,
+    "images": [
+      "gross_image23.jpg",
+      "gross_image24.jpg"
+    ],
+    "key_features": [
+      "脓肿",
+      "中央性液化性坏死",
+      "脓液流失，留脓腔，边界清楚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 12,
+    "name": "足干性坏疽",
+    "category": "大体标本",
+    "slide_num": 17,
+    "images": [
+      "gross_image25.jpg"
+    ],
+    "key_features": [
+      "坏死足趾足背僵硬，黑色",
+      "与正常标本分解清楚。恶臭"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 13,
+    "name": "足湿性坏疽",
+    "category": "大体标本",
+    "slide_num": 18,
+    "images": [
+      "gross_image26.jpg"
+    ],
+    "key_features": [
+      "足，部分小腿坏死，足趾高度膨胀潮湿，灰黑",
+      "边界不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 14,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 19,
+    "images": [
+      "gross_image27.jpg",
+      "gross_image28.jpg"
+    ],
+    "key_features": [
+      "体积变小，变硬，实质变，灰白条索状增生",
+      "厚壁空洞",
+      "由内向外，干酪样坏死物，肉芽组织，纤维结缔组织",
+      "散在不等",
+      "干酪样坏死灶，肺结核",
+      "散在空洞",
+      "胸膜增厚，脏壁黏连"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 15,
+    "name": "慢性胃溃疡",
+    "category": "大体标本",
+    "slide_num": 20,
+    "images": [
+      "gross_image29.jpg",
+      "gross_image30.jpg"
+    ],
+    "key_features": [
+      "鉴别要点：",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 16,
+    "name": "疤痕疙瘩",
+    "category": "大体标本",
+    "slide_num": 21,
+    "images": [
+      "gross_image31.jpg"
+    ],
+    "key_features": [
+      "过度生长的疤痕组织",
+      "表面覆盖表皮组织，质硬，灰白色束状纤维"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 17,
+    "name": "急性阑尾炎",
+    "category": "大体标本",
+    "slide_num": 23,
+    "images": [
+      "gross_image32.jpg",
+      "gross_image33.jpg"
+    ],
+    "key_features": [
+      "阑尾",
+      "充血，血管显著",
+      "还有炎性渗出物",
+      "阑尾",
+      "肿大、淡红"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 18,
+    "name": "慢性肺淤血",
+    "category": "大体标本",
+    "slide_num": 24,
+    "images": [
+      "gross_image34.jpg",
+      "gross_image35.jpg"
+    ],
+    "key_features": [
+      "肺肿大",
+      "切面无正常孔隙结构",
+      "棕色",
+      "肺下部",
+      "为重",
+      "肺褐色硬化（含铁血黄素）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 19,
+    "name": "慢性肝淤血",
+    "category": "大体标本",
+    "slide_num": 25,
+    "images": [
+      "gross_image36.jpg",
+      "gross_image37.jpg"
+    ],
+    "key_features": [
+      "肝体积大，暗红",
+      "切面小叶",
+      "红黄相间网络图纹"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 20,
+    "name": "脑出血",
+    "category": "大体标本",
+    "slide_num": 26,
+    "images": [
+      "gross_image38.jpg"
+    ],
+    "key_features": [
+      "出血灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 21,
+    "name": "胃粘膜点状出血",
+    "category": "大体标本",
+    "slide_num": 27,
+    "images": [
+      "gross_image39.jpg"
+    ],
+    "key_features": [
+      "胃粘膜",
+      "多次瘀点瘀斑",
+      "渗出性出血"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 22,
+    "name": "心包和心内膜出血",
+    "category": "大体标本",
+    "slide_num": 28,
+    "images": [
+      "gross_image40.jpg",
+      "gross_image41.jpg"
+    ],
+    "key_features": [
+      "心内膜",
+      "和心外膜有",
+      "斑块状出血",
+      "渗出性出血"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 23,
+    "name": "血栓",
+    "category": "大体标本",
+    "slide_num": 29,
+    "images": [
+      "gross_image42.jpg"
+    ],
+    "key_features": [
+      "圆柱状体充满管腔",
+      "血栓表面粗糙无光泽",
+      "红白相间结构"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 24,
+    "name": "机化血栓",
+    "category": "大体标本",
+    "slide_num": 30,
+    "images": [
+      "gross_image43.jpg"
+    ],
+    "key_features": [
+      "卵巢、输卵管",
+      "卵巢",
+      "有针尖再通的小血管",
+      "另一侧还是尚未机化的"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 25,
+    "name": "肾凝固性坏死",
+    "category": "大体标本",
+    "slide_num": 31,
+    "images": [
+      "gross_image18.jpg"
+    ],
+    "key_features": [
+      "切面",
+      "包膜楔形病灶",
+      "境界清楚，朝向肾门",
+      "肾表面不规则凹陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 26,
+    "name": "脾贫血性坏死",
+    "category": "大体标本",
+    "slide_num": 32,
+    "images": [
+      "gross_image19.jpg",
+      "gross_image20.jpg"
+    ],
+    "key_features": [
+      "灰白色三角形坏死灶",
+      "界限清楚，周围有棕黄色条带围绕"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 27,
+    "name": "肺出血性梗死",
+    "category": "大体标本",
+    "slide_num": 33,
+    "images": [
+      "gross_image44.jpg",
+      "gross_image45.jpg"
+    ],
+    "key_features": [
+      "锥形梗死灶",
+      "指肺门",
+      "暗红，界限清",
+      "肺肿胀饱满，灰褐色，硬实"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 28,
+    "name": "肠",
+    "category": "大体标本",
+    "slide_num": 34,
+    "images": [
+      "gross_image46.jpg",
+      "gross_image47.jpg"
+    ],
+    "key_features": [
+      "与正常肠段对比",
+      "梗死灶黑褐色",
+      "无光泽",
+      "层次不清，结构破坏，分界清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 29,
+    "name": "纤维蛋白性心包炎（急性风湿性",
+    "category": "大体标本",
+    "slide_num": 36,
+    "images": [
+      "gross_image48.jpg",
+      "gross_image49.jpg"
+    ],
+    "key_features": [
+      "絮状纤维素蛋白渗出"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 30,
+    "name": "慢性黏连性心包炎",
+    "category": "大体标本",
+    "slide_num": 37,
+    "images": [
+      "gross_image50.jpg",
+      "gross_image51.jpg",
+      "gross_image52.jpg"
+    ],
+    "key_features": [
+      "纤维蛋白渗出后续表现",
+      "心包腔囊黏连，条索状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 31,
+    "name": "慢性扁桃体炎",
+    "category": "大体标本",
+    "slide_num": 38,
+    "images": [
+      "gross_image54.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 32,
+    "name": "脑脓肿",
+    "category": "大体标本",
+    "slide_num": 39,
+    "images": [
+      "gross_image23.jpg",
+      "gross_image24.jpg"
+    ],
+    "key_features": [
+      "脓肿",
+      "中央性液化性坏死",
+      "脓液流失，留脓腔，边界清楚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 33,
+    "name": "多发性肾脓肿",
+    "category": "大体标本",
+    "slide_num": 40,
+    "images": [
+      "gross_image55.jpg"
+    ],
+    "key_features": [
+      "散在灰白脓肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 34,
+    "name": "多发性肺脓肿",
+    "category": "大体标本",
+    "slide_num": 41,
+    "images": [
+      "gross_image56.jpg",
+      "gross_image57.jpg"
+    ],
+    "key_features": [
+      "白色脓肿灶",
+      "散在多发"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 35,
+    "name": "急性化脓性阑尾炎",
+    "category": "大体标本",
+    "slide_num": 42,
+    "images": [
+      "gross_image58.jpg",
+      "gross_image59.jpg"
+    ],
+    "key_features": [
+      "化脓性，粘膜脱落"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 36,
+    "name": "肠系膜淋巴炭疽",
+    "category": "大体标本",
+    "slide_num": 43,
+    "images": [
+      "gross_image60.jpg"
+    ],
+    "key_features": [
+      "炭疽"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 37,
+    "name": "气管白喉",
+    "category": "大体标本",
+    "slide_num": 44,
+    "images": [
+      "gross_image61.jpg",
+      "gross_image62.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 38,
+    "name": "皮肤乳头状瘤",
+    "category": "大体标本",
+    "slide_num": 46,
+    "images": [
+      "gross_image63.jpg"
+    ],
+    "key_features": [
+      "皮肤",
+      "外生性生长",
+      "真皮分界清楚",
+      "瘤组织",
+      "乳头状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 39,
+    "name": "子宫颈鳞状细胞癌",
+    "category": "大体标本",
+    "slide_num": 47,
+    "images": [
+      "gross_image64.jpg"
+    ],
+    "key_features": [
+      "子宫颈鳞状上皮",
+      "外生生长，境界不清",
+      "肿瘤呈",
+      "菜花状",
+      "色灰白，出血坏死，浸润破坏宫颈部，阴道壁"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 40,
+    "name": "阴茎癌",
+    "category": "大体标本",
+    "slide_num": 48,
+    "images": [
+      "gross_image65.jpg"
+    ],
+    "key_features": [
+      "龟头",
+      "鳞状上皮",
+      "外生浸润生长，境界不清",
+      "肿瘤呈",
+      "菜花状",
+      "表面溃烂。切面无包膜，以侵犯阴茎海绵体部"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 41,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 49,
+    "images": [
+      "gross_image66.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长",
+      "有完整包膜",
+      "组织多",
+      "房囊性",
+      "灰白色，腔内充满",
+      "蓝色胶东样物体"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 42,
+    "name": "卵巢浆液性乳头状囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 50,
+    "images": [
+      "gross_image67.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长，有完整包膜",
+      "切面呈单个或较大囊腔",
+      "囊壁",
+      "菜花状瘤组织，囊腔浆液"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 43,
+    "name": "脂肪瘤",
+    "category": "大体标本",
+    "slide_num": 51,
+    "images": [
+      "gross_image68.jpg",
+      "gross_image69.jpg"
+    ],
+    "key_features": [
+      "膨胀性生长",
+      "完整纤维包膜",
+      "分叶状和结节状",
+      "与正常",
+      "脂肪相似",
+      "灰白色纤维间隔"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 44,
+    "name": "皮肤纤维肉瘤",
+    "category": "大体标本",
+    "slide_num": 52,
+    "images": [
+      "gross_image70.jpg"
+    ],
+    "key_features": [
+      "皮下",
+      "浸润生长",
+      "边界清楚，皮肤腐蚀",
+      "表皮巨块，质软，少纤维组织",
+      "细腻成",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 45,
+    "name": "乳腺癌（正面",
+    "category": "大体标本",
+    "slide_num": 53,
+    "images": [
+      "gross_image71.jpg",
+      "gross_image72.jpg"
+    ],
+    "key_features": [
+      "乳头下陷",
+      "橘皮状外观",
+      "浸润生长，边界不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 46,
+    "name": "乳腺癌（切面",
+    "category": "大体标本",
+    "slide_num": 54,
+    "images": [
+      "gross_image73.jpg",
+      "gross_image74.jpg"
+    ],
+    "key_features": [
+      "切面脂肪组织大块浸润",
+      "肿瘤下届边界不清",
+      "蟹足状",
+      "灰黑色出血坏色灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 47,
+    "name": "直肠粘液腺癌",
+    "category": "大体标本",
+    "slide_num": 55,
+    "images": [
+      "gross_image75.jpg"
+    ],
+    "key_features": [
+      "直肠浸润生长，突出肠腔",
+      "溃疡切面",
+      "癌组织",
+      "富含",
+      "粘液",
+      "而成",
+      "半透明胶冻状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 48,
+    "name": "肝海绵状血管瘤",
+    "category": "大体标本",
+    "slide_num": 56,
+    "images": [
+      "gross_image76.jpg"
+    ],
+    "key_features": [
+      "暗红色病灶",
+      "（固定黑色）",
+      "边界尚清，无包膜，浸润生长",
+      "切面",
+      "海绵状",
+      "腔内充血",
+      "血窦"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 49,
+    "name": "肝转移性胃癌",
+    "category": "大体标本",
+    "slide_num": 57,
+    "images": [
+      "gross_image77.jpg",
+      "gross_image78.jpg"
+    ],
+    "key_features": [
+      "肝表面",
+      "灰白色胶东状",
+      "胃的",
+      "粘液性癌转移",
+      "（原发瘤）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 50,
+    "name": "肺癌气管旁淋巴结转移",
+    "category": "大体标本",
+    "slide_num": 58,
+    "images": [
+      "gross_image79.jpg",
+      "gross_image80.jpg"
+    ],
+    "key_features": [
+      "肺叶",
+      "灰白色结节状",
+      "无包膜，浸润",
+      "气管旁淋巴结肿大",
+      "黏连成块",
+      "大体结构相似"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 51,
+    "name": "骨肉瘤肺转移",
+    "category": "大体标本",
+    "slide_num": 59,
+    "images": [
+      "gross_image81.jpg",
+      "gross_image82.jpg"
+    ],
+    "key_features": [
+      "肺散在",
+      "大小不一圆形瘤结节",
+      "边界清楚，无包膜，细腻",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 52,
+    "name": "卵巢囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 60,
+    "images": [
+      "gross_image83.jpg"
+    ],
+    "key_features": [
+      "肿瘤椭圆",
+      "包膜完整",
+      "切面单房多房，囊壁颗粒，结节",
+      "囊内成分复杂（皮脂毛发）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 53,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 62,
+    "images": [
+      "gross_image84.jpg",
+      "gross_image85.jpg"
+    ],
+    "key_features": [
+      "粘膜肌面浆膜面下面",
+      "个灰白结节",
+      "切面灰白灰红",
+      "编织状，旋涡状排列"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 54,
+    "name": "乳房",
+    "category": "大体标本",
+    "slide_num": 63,
+    "images": [
+      "gross_image86.jpg"
+    ],
+    "key_features": [
+      "乳房结节状肿物",
+      "界限清楚。有完整包膜"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 55,
+    "name": "食管鳞状细胞癌",
+    "category": "大体标本",
+    "slide_num": 64,
+    "images": [
+      "gross_image87.jpg",
+      "gross_image88.jpg"
+    ],
+    "key_features": [
+      "食管上皮隆状肿起物",
+      "界限不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 56,
+    "name": "结肠腺癌",
+    "category": "大体标本",
+    "slide_num": 65,
+    "images": [
+      "gross_image89.jpg",
+      "gross_image90.jpg"
+    ],
+    "key_features": [
+      "肠管",
+      "灰白隆起物",
+      "浸润直肠外膜层"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 57,
+    "name": "骨肉瘤",
+    "category": "大体标本",
+    "slide_num": 66,
+    "images": [
+      "gross_image91.jpg",
+      "gross_image92.jpg"
+    ],
+    "key_features": [
+      "骨膜，骨髓摧毁，肿瘤细胞",
+      "剖面灰白灰黄",
+      "软骨组织和骨组织"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 58,
+    "name": "动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 68,
+    "images": [
+      "gross_image93.jpg",
+      "gross_image94.jpg"
+    ],
+    "key_features": [
+      "粥样斑块"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 59,
+    "name": "脑动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 69,
+    "images": [
+      "gross_image95.jpg",
+      "gross_image96.jpg",
+      "gross_image97.jpg"
+    ],
+    "key_features": [
+      "动脉粥样斑块形成"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 60,
+    "name": "冠状动脉粥样硬化并发主动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 70,
+    "images": [
+      "gross_image98.jpg",
+      "gross_image99.jpg"
+    ],
+    "key_features": [
+      "主动脉粥样斑块"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 61,
+    "name": "高血压心脏病向心性肥大",
+    "category": "大体标本",
+    "slide_num": 71,
+    "images": [
+      "gross_image8.jpg",
+      "gross_image9.jpg"
+    ],
+    "key_features": [
+      "心肌肥厚",
+      "心脏体积大，心尖钝园，重量增",
+      "左心室肥大，乳头肌增粗",
+      "心腔扩张",
+      "瓣膜无",
+      "病变"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 62,
+    "name": "原发性颗粒性固缩肾",
+    "category": "大体标本",
+    "slide_num": 72,
+    "images": [
+      "gross_image100.jpg",
+      "gross_image101.jpg"
+    ],
+    "key_features": [
+      "肾表面均一细小颗粒状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 63,
+    "name": "脑出血",
+    "category": "大体标本",
+    "slide_num": 73,
+    "images": [
+      "gross_image38.jpg"
+    ],
+    "key_features": [
+      "出血灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 64,
+    "name": "亚急性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 75,
+    "images": [
+      "gross_image102.jpg",
+      "gross_image103.jpg",
+      "gross_image104.jpg"
+    ],
+    "key_features": [
+      "心瓣膜菜花状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 65,
+    "name": "初发性风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 76,
+    "images": [
+      "gross_image105.jpg",
+      "gross_image106.jpg"
+    ],
+    "key_features": [
+      "心瓣膜串珠状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 66,
+    "name": "慢性瓣膜病",
+    "category": "大体标本",
+    "slide_num": 77,
+    "images": [
+      "gross_image107.jpg",
+      "gross_image108.jpg"
+    ],
+    "key_features": [
+      "心瓣膜卷曲黏连",
+      "心肌肥厚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 67,
+    "name": "纤维蛋白性心包炎（急性风湿性",
+    "category": "大体标本",
+    "slide_num": 78,
+    "images": [
+      "gross_image48.jpg",
+      "gross_image49.jpg"
+    ],
+    "key_features": [
+      "絮状纤维素蛋白渗出"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 68,
+    "name": "慢性黏连性心包炎",
+    "category": "大体标本",
+    "slide_num": 79,
+    "images": [
+      "gross_image50.jpg",
+      "gross_image51.jpg",
+      "gross_image52.jpg"
+    ],
+    "key_features": [
+      "纤维蛋白渗出后续表现",
+      "心包腔囊黏连，条索状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 69,
+    "name": "肺气肿",
+    "category": "大体标本",
+    "slide_num": 81,
+    "images": [
+      "gross_image109.jpg",
+      "gross_image110.jpg"
+    ],
+    "key_features": [
+      "病灶",
+      "颜色变淡（缺血）",
+      "肺泡腔融合了",
+      "注意",
+      "：融合的肺泡腔不要与支气管混淆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 70,
+    "name": "支气管扩张",
+    "category": "大体标本",
+    "slide_num": 82,
+    "images": [
+      "gross_image111.jpg",
+      "gross_image112.jpg"
+    ],
+    "key_features": [
+      "管腔结构保持完整",
+      "支气管扩张",
+      "注意",
+      "与慢纤空的区别鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 71,
+    "name": "大叶性肺炎（灰肝期",
+    "category": "大体标本",
+    "slide_num": 83,
+    "images": [
+      "gross_image113.jpg",
+      "gross_image114.jpg"
+    ],
+    "key_features": [
+      "累积整个肺大叶",
+      "肺泡腔都是纤维组织（感觉变小了）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 72,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 84,
+    "images": [
+      "gross_image115.jpg",
+      "gross_image116.jpg"
+    ],
+    "key_features": [
+      "以细支气管为中心",
+      "散在点状",
+      "注意",
+      "与脓肿灶进行比较，一般很难鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 73,
+    "name": "肺癌气管旁淋巴结转移",
+    "category": "大体标本",
+    "slide_num": 85,
+    "images": [
+      "gross_image79.jpg",
+      "gross_image80.jpg"
+    ],
+    "key_features": [
+      "肺叶",
+      "灰白色结节状",
+      "无包膜，浸润",
+      "气管旁淋巴结肿大",
+      "黏连成块",
+      "大体结构相似"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 74,
+    "name": "慢性胃溃疡",
+    "category": "大体标本",
+    "slide_num": 89,
+    "images": [
+      "gross_image29.jpg",
+      "gross_image30.jpg"
+    ],
+    "key_features": [
+      "鉴别要点：",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 75,
+    "name": "胃（腺）癌",
+    "category": "大体标本",
+    "slide_num": 90,
+    "images": [
+      "gross_image121.jpg",
+      "gross_image122.jpg"
+    ],
+    "key_features": [
+      "火山口状",
+      "边缘不整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 76,
+    "name": "急性出血性胰腺炎",
+    "category": "大体标本",
+    "slide_num": 91,
+    "images": [
+      "gross_image123.jpg",
+      "gross_image124.jpg"
+    ],
+    "key_features": [
+      "出血灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 77,
+    "name": "急性化脓性阑尾炎",
+    "category": "大体标本",
+    "slide_num": 92,
+    "images": [
+      "gross_image58.jpg",
+      "gross_image59.jpg"
+    ],
+    "key_features": [
+      "化脓性，粘膜脱落"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 78,
+    "name": "慢性肥厚性胃炎",
+    "category": "大体标本",
+    "slide_num": 93,
+    "images": [
+      "gross_image125.jpg",
+      "gross_image126.jpg"
+    ],
+    "key_features": [
+      "胃表面像脑回"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 79,
+    "name": "多发性肝脓肿",
+    "category": "大体标本",
+    "slide_num": 94,
+    "images": [
+      "gross_image127.jpg",
+      "gross_image128.jpg"
+    ],
+    "key_features": [
+      "肝散在脓肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 80,
+    "name": "急性轻型肝炎",
+    "category": "大体标本",
+    "slide_num": 96,
+    "images": [
+      "gross_image129.jpg",
+      "gross_image130.jpg"
+    ],
+    "key_features": [
+      "发红肿胀，肝细胞结构能见"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 81,
+    "name": "急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 97,
+    "images": [
+      "gross_image131.jpg",
+      "gross_image132.jpg"
+    ],
+    "key_features": [
+      "肝表面大块无明显小叶结构"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 82,
+    "name": "亚急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 98,
+    "images": [
+      "gross_image133.jpg",
+      "gross_image134.jpg"
+    ],
+    "key_features": [
+      "有散在结节状",
+      "但是弥散四周"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 83,
+    "name": "小结节型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 99,
+    "images": [
+      "gross_image135.jpg"
+    ],
+    "key_features": [
+      "散在密集小结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 84,
+    "name": "大结节型肝硬化",
+    "category": "大体标本",
+    "slide_num": 100,
+    "images": [
+      "gross_image136.jpg",
+      "gross_image137.jpg"
+    ],
+    "key_features": [
+      "表面大小不等",
+      "或者大结节为主"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 85,
+    "name": "胆汁型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 101,
+    "images": [
+      "gross_image138.jpg",
+      "gross_image139.jpg"
+    ],
+    "key_features": [
+      "淤胆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 86,
+    "name": "肝细胞癌（大块性",
+    "category": "大体标本",
+    "slide_num": 102,
+    "images": [
+      "gross_image140.jpg",
+      "gross_image141.jpg"
+    ],
+    "key_features": [
+      "肝大块癌灶",
+      "其余无结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 87,
+    "name": "肝细胞癌（结节型",
+    "category": "大体标本",
+    "slide_num": 103,
+    "images": [
+      "gross_image142.jpg",
+      "gross_image143.jpg"
+    ],
+    "key_features": [
+      "癌灶",
+      "大结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 88,
+    "name": "急性肾小球肾炎",
+    "category": "大体标本",
+    "slide_num": 105,
+    "images": [
+      "gross_image144.jpg",
+      "gross_image145.jpg"
+    ],
+    "key_features": [
+      "蚤咬肾（散在出血点）",
+      "大红肾"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 89,
+    "name": "慢性肾小球肾炎",
+    "category": "大体标本",
+    "slide_num": 106,
+    "images": [
+      "gross_image146.jpg",
+      "gross_image147.jpg"
+    ],
+    "key_features": [
+      "大小",
+      "均一散在细颗粒"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 90,
+    "name": "慢性肾盂肾炎",
+    "category": "大体标本",
+    "slide_num": 107,
+    "images": [
+      "gross_image148.jpg",
+      "gross_image149.jpg"
+    ],
+    "key_features": [
+      "间质增生",
+      "肾表面瘢痕状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 91,
+    "name": "肾结石并发慢性肾盂肾炎",
+    "category": "大体标本",
+    "slide_num": 108,
+    "images": [
+      "gross_image150.jpg",
+      "gross_image151.jpg"
+    ],
+    "key_features": [
+      "瘢痕状",
+      "结石灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 92,
+    "name": "弥漫性非毒性甲状腺肿（胶样期",
+    "category": "大体标本",
+    "slide_num": 111,
+    "images": [
+      "gross_image154.jpg",
+      "gross_image155.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 93,
+    "name": "结节性甲状腺肿",
+    "category": "大体标本",
+    "slide_num": 112,
+    "images": [
+      "gross_image156.jpg",
+      "gross_image157.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 94,
+    "name": "毒性甲状腺肿",
+    "category": "大体标本",
+    "slide_num": 113,
+    "images": [
+      "gross_image158.jpg",
+      "gross_image159.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 95,
+    "name": "甲状腺乳头状腺癌",
+    "category": "大体标本",
+    "slide_num": 114,
+    "images": [
+      "gross_image160.jpg",
+      "gross_image161.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 96,
+    "name": "甲状腺腺瘤",
+    "category": "大体标本",
+    "slide_num": 115,
+    "images": [
+      "gross_image162.jpg",
+      "gross_image163.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 97,
+    "name": "化脓性脑膜炎（流脑",
+    "category": "大体标本",
+    "slide_num": 117,
+    "images": [
+      "gross_image164.jpg",
+      "gross_image165.jpg"
+    ],
+    "key_features": [
+      "脑膜脱落"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 98,
+    "name": "小脑扁桃体疝",
+    "category": "大体标本",
+    "slide_num": 118,
+    "images": [
+      "gross_image166.jpg"
+    ],
+    "key_features": [
+      "小脑扁桃体疝"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 99,
+    "name": "炭疽型脑膜炎",
+    "category": "大体标本",
+    "slide_num": 119,
+    "images": [
+      "gross_image167.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 100,
+    "name": "乙型脑炎",
+    "category": "大体标本",
+    "slide_num": 120,
+    "images": [
+      "gross_image168.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 101,
+    "name": "脑积水",
+    "category": "大体标本",
+    "slide_num": 121,
+    "images": [
+      "gross_image169.jpg"
+    ],
+    "key_features": [
+      "侧脑室变宽"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 102,
+    "name": "血吸虫病肝",
+    "category": "大体标本",
+    "slide_num": 123,
+    "images": [
+      "gross_image170.jpg",
+      "gross_image171.jpg"
+    ],
+    "key_features": [
+      "干线型肝硬化"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 103,
+    "name": "阿米巴肝脓肿",
+    "category": "大体标本",
+    "slide_num": 124,
+    "images": [
+      "gross_image172.jpg",
+      "gross_image173.jpg"
+    ],
+    "key_features": [
+      "阿米巴隆肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 104,
+    "name": "急性细菌性菌痢",
+    "category": "大体标本",
+    "slide_num": 125,
+    "images": [
+      "gross_image174.jpg",
+      "gross_image175.jpg"
+    ],
+    "key_features": [
+      "假膜形成"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 105,
+    "name": "肠血吸虫病早晚两期",
+    "category": "大体标本",
+    "slide_num": 126,
+    "images": [
+      "gross_image176.jpg",
+      "gross_image177.jpg"
+    ],
+    "key_features": [
+      "早期，散在点状表浅",
+      "晚期愈合形成息肉"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 106,
+    "name": "阿米巴痢疾性肠",
+    "category": "大体标本",
+    "slide_num": 127,
+    "images": [
+      "gross_image178.jpg",
+      "gross_image179.jpg"
+    ],
+    "key_features": [
+      "散在点状（烧瓶状腔隙）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 107,
+    "name": "伤寒回肠",
+    "category": "大体标本",
+    "slide_num": 128,
+    "images": [
+      "gross_image180.jpg"
+    ],
+    "key_features": [
+      "与肠长轴平行隆起物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 108,
+    "name": "伤寒坏死结痂期",
+    "category": "大体标本",
+    "slide_num": 129,
+    "images": [
+      "gross_image181.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 109,
+    "name": "原发性肺结核",
+    "category": "大体标本",
+    "slide_num": 131,
+    "images": [
+      "gross_image182.jpg"
+    ],
+    "key_features": [
+      "肺原发综合征"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 110,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 133,
+    "images": [
+      "gross_image184.jpg",
+      "gross_image185.jpg"
+    ],
+    "key_features": [
+      "弥漫性点状粟粒白色病变",
+      "血路转移"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 111,
+    "name": "局灶型肺结核",
+    "category": "大体标本",
+    "slide_num": 134,
+    "images": [
+      "gross_image16.jpg",
+      "gross_image17.jpg"
+    ],
+    "key_features": [
+      "钙化病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 112,
+    "name": "肺结核钙化",
+    "category": "大体标本",
+    "slide_num": 135,
+    "images": [
+      "gross_image186.jpg",
+      "gross_image187.jpg"
+    ],
+    "key_features": [
+      "肺上下叶",
+      "粟粒性钙化灶",
+      "粉白，质地硬，境界清楚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 113,
+    "name": "局灶型肺结核",
+    "category": "大体标本",
+    "slide_num": 136,
+    "images": [
+      "gross_image188.jpg",
+      "gross_image189.jpg"
+    ],
+    "key_features": [
+      "肺尖下",
+      "4cm",
+      "直径",
+      "0.5-1cm",
+      "境界",
+      "清楚、纤维包裹",
+      "病变以",
+      "最常见的"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 114,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 137,
+    "images": [
+      "gross_image27.jpg",
+      "gross_image28.jpg"
+    ],
+    "key_features": [
+      "体积变小，变硬，实质变，灰白条索状增生",
+      "厚壁空洞",
+      "由内向外，干酪样坏死物，肉芽组织，纤维结缔组织",
+      "散在不等",
+      "干酪样坏死灶，肺结核",
+      "散在空洞",
+      "胸膜增厚，脏壁黏连"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 115,
+    "name": "干酪样肺炎",
+    "category": "大体标本",
+    "slide_num": 138,
+    "images": [
+      "gross_image190.jpg",
+      "gross_image191.jpg"
+    ],
+    "key_features": [
+      "干酪样坏死灶扩散到整个肺脏"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 116,
+    "name": "肺结核球",
+    "category": "大体标本",
+    "slide_num": 139,
+    "images": [
+      "gross_image192.jpg",
+      "gross_image193.jpg"
+    ],
+    "key_features": [
+      "包膜完整的肺结核球",
+      "中央干酪样坏死",
+      "位于肺上叶",
+      "为单个",
+      "直径"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 117,
+    "name": "结核性胸膜炎",
+    "category": "大体标本",
+    "slide_num": 140,
+    "images": [
+      "gross_image194.jpg",
+      "gross_image195.jpg"
+    ],
+    "key_features": [
+      "胸膜增厚",
+      "白色结核病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 118,
+    "name": "支气管旁淋巴结结核",
+    "category": "大体标本",
+    "slide_num": 141,
+    "images": [
+      "gross_image196.jpg",
+      "gross_image197.jpg"
+    ],
+    "key_features": [
+      "支气管淋巴结有白色肺结核病灶（干酪样）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 119,
+    "name": "肠系膜淋巴结核",
+    "category": "大体标本",
+    "slide_num": 142,
+    "images": [
+      "gross_image21.jpg",
+      "gross_image22.jpg"
+    ],
+    "key_features": [
+      "肿大",
+      "淋巴结互相黏连",
+      "坏死区",
+      "域多，黄白色，片状成奶酪"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 120,
+    "name": "慢性肾结核",
+    "category": "大体标本",
+    "slide_num": 143,
+    "images": [
+      "gross_image198.jpg",
+      "gross_image199.jpg"
+    ],
+    "key_features": [
+      "干酪样坏死？"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 121,
+    "name": "结核性脑膜炎",
+    "category": "大体标本",
+    "slide_num": 144,
+    "images": [
+      "gross_image200.jpg",
+      "gross_image201.jpg"
+    ],
+    "key_features": [
+      "颅底结核灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 122,
+    "name": "骨关节结核",
+    "category": "大体标本",
+    "slide_num": 145,
+    "images": [
+      "gross_image202.jpg"
+    ],
+    "key_features": [
+      "骨关节出有结核灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 123,
+    "name": "心肌棕黄色萎缩",
+    "category": "大体标本",
+    "slide_num": 148,
+    "images": [
+      "gross_image4.jpg",
+      "gross_image5.jpg"
+    ],
+    "key_features": [
+      "萎缩",
+      "心脏变硬变尖",
+      "表面冠状动脉弯曲",
+      "此例还有动脉粥样硬化"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 124,
+    "name": "高血压心脏病向心性肥大",
+    "category": "大体标本",
+    "slide_num": 149,
+    "images": [
+      "gross_image8.jpg",
+      "gross_image9.jpg"
+    ],
+    "key_features": [
+      "心肌肥厚",
+      "心脏体积大，心尖钝园，重量增",
+      "左心室肥大，乳头肌增粗",
+      "心腔扩张",
+      "瓣膜无",
+      "病变"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 125,
+    "name": "心包和心内膜出血",
+    "category": "大体标本",
+    "slide_num": 151,
+    "images": [
+      "gross_image40.jpg",
+      "gross_image41.jpg"
+    ],
+    "key_features": [
+      "心内膜",
+      "和心外膜有",
+      "斑块状出血",
+      "渗出性出血"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 126,
+    "name": "机化血栓",
+    "category": "大体标本",
+    "slide_num": 152,
+    "images": [
+      "gross_image43.jpg"
+    ],
+    "key_features": [
+      "卵巢、输卵管",
+      "卵巢",
+      "有针尖再通的小血管",
+      "另一侧还是尚未机化的"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 127,
+    "name": "动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 153,
+    "images": [
+      "gross_image93.jpg",
+      "gross_image94.jpg"
+    ],
+    "key_features": [
+      "粥样斑块"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 128,
+    "name": "冠状动脉粥样硬化并发主动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 154,
+    "images": [
+      "gross_image98.jpg",
+      "gross_image99.jpg"
+    ],
+    "key_features": [
+      "主动脉粥样斑块"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 129,
+    "name": "再发风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 155,
+    "images": [
+      "gross_image207.jpg",
+      "gross_image208.jpg"
+    ],
+    "key_features": [
+      "风湿反复发作",
+      "卷曲纤维化再生",
+      "心瓣膜增厚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 130,
+    "name": "亚急性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 156,
+    "images": [
+      "gross_image102.jpg",
+      "gross_image103.jpg",
+      "gross_image104.jpg"
+    ],
+    "key_features": [
+      "心瓣膜菜花状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 131,
+    "name": "初发性风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 157,
+    "images": [
+      "gross_image105.jpg",
+      "gross_image106.jpg"
+    ],
+    "key_features": [
+      "心瓣膜串珠状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 132,
+    "name": "慢性瓣膜病",
+    "category": "大体标本",
+    "slide_num": 158,
+    "images": [
+      "gross_image107.jpg",
+      "gross_image108.jpg"
+    ],
+    "key_features": [
+      "心瓣膜卷曲黏连",
+      "心肌肥厚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 133,
+    "name": "纤维蛋白性心包炎（急性风湿性",
+    "category": "大体标本",
+    "slide_num": 159,
+    "images": [
+      "gross_image48.jpg",
+      "gross_image49.jpg"
+    ],
+    "key_features": [
+      "絮状纤维素蛋白渗出"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 134,
+    "name": "慢性黏连性心包炎",
+    "category": "大体标本",
+    "slide_num": 160,
+    "images": [
+      "gross_image50.jpg",
+      "gross_image51.jpg",
+      "gross_image52.jpg"
+    ],
+    "key_features": [
+      "纤维蛋白渗出后续表现",
+      "心包腔囊黏连，条索状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 135,
+    "name": "局灶型肺结核",
+    "category": "大体标本",
+    "slide_num": 162,
+    "images": [
+      "gross_image16.jpg",
+      "gross_image17.jpg"
+    ],
+    "key_features": [
+      "钙化病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 136,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 163,
+    "images": [
+      "gross_image27.jpg",
+      "gross_image28.jpg"
+    ],
+    "key_features": [
+      "体积变小，变硬，实质变，灰白条索状增生",
+      "厚壁空洞",
+      "由内向外，干酪样坏死物，肉芽组织，纤维结缔组织",
+      "散在不等",
+      "干酪样坏死灶，肺结核",
+      "散在空洞",
+      "胸膜增厚，脏壁黏连"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 137,
+    "name": "慢性肺淤血",
+    "category": "大体标本",
+    "slide_num": 164,
+    "images": [
+      "gross_image34.jpg",
+      "gross_image35.jpg"
+    ],
+    "key_features": [
+      "肺肿大",
+      "切面无正常孔隙结构",
+      "棕色",
+      "肺下部",
+      "为重",
+      "肺褐色硬化（含铁血黄素）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 138,
+    "name": "肺出血性梗死",
+    "category": "大体标本",
+    "slide_num": 165,
+    "images": [
+      "gross_image44.jpg",
+      "gross_image45.jpg"
+    ],
+    "key_features": [
+      "锥形梗死灶",
+      "指肺门",
+      "暗红，界限清",
+      "肺肿胀饱满，灰褐色，硬实"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 139,
+    "name": "多发性肺脓肿",
+    "category": "大体标本",
+    "slide_num": 166,
+    "images": [
+      "gross_image56.jpg",
+      "gross_image57.jpg"
+    ],
+    "key_features": [
+      "白色脓肿灶",
+      "散在多发"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 140,
+    "name": "肺癌气管旁淋巴结转移",
+    "category": "大体标本",
+    "slide_num": 167,
+    "images": [
+      "gross_image79.jpg",
+      "gross_image80.jpg"
+    ],
+    "key_features": [
+      "肺叶",
+      "灰白色结节状",
+      "无包膜，浸润",
+      "气管旁淋巴结肿大",
+      "黏连成块",
+      "大体结构相似"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 141,
+    "name": "骨肉瘤肺转移",
+    "category": "大体标本",
+    "slide_num": 168,
+    "images": [
+      "gross_image81.jpg",
+      "gross_image82.jpg"
+    ],
+    "key_features": [
+      "肺散在",
+      "大小不一圆形瘤结节",
+      "边界清楚，无包膜，细腻",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 142,
+    "name": "大叶性肺炎（灰肝期",
+    "category": "大体标本",
+    "slide_num": 169,
+    "images": [
+      "gross_image113.jpg",
+      "gross_image114.jpg"
+    ],
+    "key_features": [
+      "累积整个肺大叶",
+      "肺泡腔都是纤维组织（感觉变小了）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 143,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 170,
+    "images": [
+      "gross_image115.jpg",
+      "gross_image116.jpg"
+    ],
+    "key_features": [
+      "以细支气管为中心",
+      "散在点状",
+      "注意",
+      "与脓肿灶进行比较，一般很难鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 144,
+    "name": "肺气肿",
+    "category": "大体标本",
+    "slide_num": 171,
+    "images": [
+      "gross_image109.jpg",
+      "gross_image110.jpg"
+    ],
+    "key_features": [
+      "病灶",
+      "颜色变淡（缺血）",
+      "肺泡腔融合了",
+      "注意",
+      "：融合的肺泡腔不要与支气管混淆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 145,
+    "name": "支气管扩张",
+    "category": "大体标本",
+    "slide_num": 172,
+    "images": [
+      "gross_image111.jpg",
+      "gross_image112.jpg"
+    ],
+    "key_features": [
+      "管腔结构保持完整",
+      "支气管扩张",
+      "注意",
+      "与慢纤空的区别鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 146,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 173,
+    "images": [
+      "gross_image184.jpg",
+      "gross_image185.jpg"
+    ],
+    "key_features": [
+      "弥漫性点状粟粒白色病变",
+      "血路转移"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 147,
+    "name": "干酪样肺炎",
+    "category": "大体标本",
+    "slide_num": 174,
+    "images": [
+      "gross_image190.jpg",
+      "gross_image191.jpg"
+    ],
+    "key_features": [
+      "干酪样坏死灶扩散到整个肺脏"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 148,
+    "name": "肺结核钙化",
+    "category": "大体标本",
+    "slide_num": 175,
+    "images": [
+      "gross_image186.jpg",
+      "gross_image187.jpg"
+    ],
+    "key_features": [
+      "肺上下叶",
+      "粟粒性钙化灶",
+      "粉白，质地硬，境界清楚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 149,
+    "name": "支气管旁淋巴结结核",
+    "category": "大体标本",
+    "slide_num": 176,
+    "images": [
+      "gross_image196.jpg",
+      "gross_image197.jpg"
+    ],
+    "key_features": [
+      "支气管淋巴结有白色肺结核病灶（干酪样）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 150,
+    "name": "肺结核球",
+    "category": "大体标本",
+    "slide_num": 177,
+    "images": [
+      "gross_image192.jpg",
+      "gross_image193.jpg"
+    ],
+    "key_features": [
+      "包膜完整的肺结核球",
+      "中央干酪样坏死"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 151,
+    "name": "结核性胸膜炎",
+    "category": "大体标本",
+    "slide_num": 178,
+    "images": [
+      "gross_image194.jpg",
+      "gross_image195.jpg"
+    ],
+    "key_features": [
+      "胸膜增厚",
+      "白色结核病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 152,
+    "name": "慢性肝淤血",
+    "category": "大体标本",
+    "slide_num": 180,
+    "images": [
+      "gross_image36.jpg",
+      "gross_image37.jpg"
+    ],
+    "key_features": [
+      "肝体积大，暗红",
+      "切面小叶",
+      "红黄相间网络图纹"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 153,
+    "name": "肝海绵状血管瘤",
+    "category": "大体标本",
+    "slide_num": 181,
+    "images": [
+      "gross_image76.jpg"
+    ],
+    "key_features": [
+      "暗红色病灶",
+      "（固定黑色）",
+      "边界尚清，无包膜，浸润生长",
+      "切面",
+      "海绵状",
+      "腔内充血",
+      "血窦"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 154,
+    "name": "肝转移性胃癌",
+    "category": "大体标本",
+    "slide_num": 182,
+    "images": [
+      "gross_image77.jpg",
+      "gross_image78.jpg"
+    ],
+    "key_features": [
+      "肝表面",
+      "灰白色胶东状",
+      "胃的",
+      "粘液性癌转移",
+      "（原发瘤）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 155,
+    "name": "多发性肝脓肿",
+    "category": "大体标本",
+    "slide_num": 183,
+    "images": [
+      "gross_image127.jpg",
+      "gross_image128.jpg"
+    ],
+    "key_features": [
+      "肝散在脓肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 156,
+    "name": "急性轻型肝炎",
+    "category": "大体标本",
+    "slide_num": 184,
+    "images": [
+      "gross_image129.jpg",
+      "gross_image130.jpg"
+    ],
+    "key_features": [
+      "发红肿胀，肝细胞结构能见"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 157,
+    "name": "急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 185,
+    "images": [
+      "gross_image131.jpg",
+      "gross_image132.jpg"
+    ],
+    "key_features": [
+      "肝表面大块无明显小叶结构"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 158,
+    "name": "亚急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 186,
+    "images": [
+      "gross_image133.jpg",
+      "gross_image134.jpg"
+    ],
+    "key_features": [
+      "有散在结节状",
+      "但是弥散四周"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 159,
+    "name": "小结节型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 187,
+    "images": [
+      "gross_image135.jpg"
+    ],
+    "key_features": [
+      "散在密集小结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 160,
+    "name": "大结节型肝硬化",
+    "category": "大体标本",
+    "slide_num": 188,
+    "images": [
+      "gross_image136.jpg",
+      "gross_image137.jpg"
+    ],
+    "key_features": [
+      "表面大小不等",
+      "或者大结节为主"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 161,
+    "name": "胆汁型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 189,
+    "images": [
+      "gross_image138.jpg",
+      "gross_image139.jpg"
+    ],
+    "key_features": [
+      "淤胆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 162,
+    "name": "肝细胞癌（大块性",
+    "category": "大体标本",
+    "slide_num": 190,
+    "images": [
+      "gross_image140.jpg",
+      "gross_image141.jpg"
+    ],
+    "key_features": [
+      "肝大块癌灶",
+      "其余无结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 163,
+    "name": "肝细胞癌（结节型",
+    "category": "大体标本",
+    "slide_num": 191,
+    "images": [
+      "gross_image142.jpg",
+      "gross_image143.jpg"
+    ],
+    "key_features": [
+      "癌灶",
+      "大结节"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 164,
+    "name": "血吸虫病肝",
+    "category": "大体标本",
+    "slide_num": 192,
+    "images": [
+      "gross_image170.jpg",
+      "gross_image171.jpg"
+    ],
+    "key_features": [
+      "干线型肝硬化"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 165,
+    "name": "阿米巴肝脓肿",
+    "category": "大体标本",
+    "slide_num": 193,
+    "images": [
+      "gross_image172.jpg",
+      "gross_image173.jpg"
+    ],
+    "key_features": [
+      "阿米巴隆肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 166,
+    "name": "肾盂积水",
+    "category": "大体标本",
+    "slide_num": 195,
+    "images": [
+      "gross_image6.jpg",
+      "gross_image7.jpg"
+    ],
+    "key_features": [
+      "肾变大",
+      "髓质分界不清",
+      "肾盂肾盏高度扩张成囊状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 167,
+    "name": "肾水肿",
+    "category": "大体标本",
+    "slide_num": 196,
+    "images": [
+      "gross_image10.jpg"
+    ],
+    "key_features": [
+      "肾体积变大，被膜紧张，苍白浑浊",
+      "皮质增厚肿胀",
+      "皮髓质分界不清",
+      "如水煮",
+      "血管下陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 168,
+    "name": "肾凝固性坏死",
+    "category": "大体标本",
+    "slide_num": 197,
+    "images": [
+      "gross_image18.jpg"
+    ],
+    "key_features": [
+      "切面",
+      "包膜楔形病灶",
+      "境界清楚，朝向肾门",
+      "肾表面不规则凹陷"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 169,
+    "name": "多发性肾脓肿",
+    "category": "大体标本",
+    "slide_num": 198,
+    "images": [
+      "gross_image55.jpg"
+    ],
+    "key_features": [
+      "散在灰白脓肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 170,
+    "name": "原发性颗粒性固缩肾",
+    "category": "大体标本",
+    "slide_num": 199,
+    "images": [
+      "gross_image100.jpg",
+      "gross_image101.jpg"
+    ],
+    "key_features": [
+      "肾表面均一细小颗粒状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 171,
+    "name": "急性肾小球肾炎",
+    "category": "大体标本",
+    "slide_num": 200,
+    "images": [
+      "gross_image144.jpg",
+      "gross_image145.jpg"
+    ],
+    "key_features": [
+      "蚤咬肾（散在出血点）",
+      "大红肾"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 172,
+    "name": "慢性肾小球肾炎",
+    "category": "大体标本",
+    "slide_num": 201,
+    "images": [
+      "gross_image146.jpg",
+      "gross_image147.jpg"
+    ],
+    "key_features": [
+      "大小",
+      "均一散在细颗粒"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 173,
+    "name": "慢性肾盂肾炎",
+    "category": "大体标本",
+    "slide_num": 202,
+    "images": [
+      "gross_image148.jpg",
+      "gross_image149.jpg"
+    ],
+    "key_features": [
+      "间质增生",
+      "肾表面瘢痕状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 174,
+    "name": "肾结石并发慢性肾盂肾炎",
+    "category": "大体标本",
+    "slide_num": 203,
+    "images": [
+      "gross_image150.jpg",
+      "gross_image151.jpg"
+    ],
+    "key_features": [
+      "瘢痕状",
+      "结石灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 175,
+    "name": "慢性肾结核",
+    "category": "大体标本",
+    "slide_num": 204,
+    "images": [
+      "gross_image198.jpg",
+      "gross_image199.jpg"
+    ],
+    "key_features": [
+      "干酪样坏死？"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 176,
+    "name": "肠系膜淋巴结核",
+    "category": "大体标本",
+    "slide_num": 206,
+    "images": [
+      "gross_image21.jpg",
+      "gross_image22.jpg"
+    ],
+    "key_features": [
+      "肿大",
+      "淋巴结互相黏连",
+      "坏死区",
+      "域多，黄白色，片状成奶酪"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 177,
+    "name": "慢性胃溃疡",
+    "category": "大体标本",
+    "slide_num": 207,
+    "images": [
+      "gross_image209.jpg",
+      "gross_image210.jpg"
+    ],
+    "key_features": [
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 178,
+    "name": "急性阑尾炎",
+    "category": "大体标本",
+    "slide_num": 208,
+    "images": [
+      "gross_image32.jpg",
+      "gross_image33.jpg"
+    ],
+    "key_features": [
+      "阑尾",
+      "充血，血管显著",
+      "还有炎性渗出物",
+      "阑尾",
+      "肿大、淡红"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 179,
+    "name": "胃粘膜点状出血",
+    "category": "大体标本",
+    "slide_num": 209,
+    "images": [
+      "gross_image39.jpg"
+    ],
+    "key_features": [
+      "胃粘膜",
+      "多次瘀点瘀斑",
+      "渗出性出血"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 180,
+    "name": "肠",
+    "category": "大体标本",
+    "slide_num": 210,
+    "images": [
+      "gross_image46.jpg",
+      "gross_image47.jpg"
+    ],
+    "key_features": [
+      "与正常肠段对比",
+      "梗死灶黑褐色",
+      "无光泽",
+      "层次不清，结构破坏，分界清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 181,
+    "name": "肠系膜淋巴炭疽",
+    "category": "大体标本",
+    "slide_num": 211,
+    "images": [
+      "gross_image60.jpg"
+    ],
+    "key_features": [
+      "炭疽"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 182,
+    "name": "直肠粘液腺癌",
+    "category": "大体标本",
+    "slide_num": 212,
+    "images": [
+      "gross_image75.jpg"
+    ],
+    "key_features": [
+      "直肠浸润生长，突出肠腔",
+      "溃疡切面",
+      "癌组织",
+      "富含",
+      "粘液",
+      "而成",
+      "半透明胶冻状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 183,
+    "name": "肠系膜转移性癌",
+    "category": "大体标本",
+    "slide_num": 213,
+    "images": [
+      "gross_image211.jpg",
+      "gross_image212.jpg"
+    ],
+    "key_features": [
+      "肠系膜散在",
+      "大小不一癌结节",
+      "部分癌结节融合片状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 184,
+    "name": "食管鳞状细胞癌",
+    "category": "大体标本",
+    "slide_num": 214,
+    "images": [
+      "gross_image87.jpg",
+      "gross_image88.jpg"
+    ],
+    "key_features": [
+      "食管上皮隆状肿起物",
+      "界限不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 185,
+    "name": "结肠腺癌",
+    "category": "大体标本",
+    "slide_num": 215,
+    "images": [
+      "gross_image89.jpg",
+      "gross_image90.jpg"
+    ],
+    "key_features": [
+      "肠管",
+      "灰白隆起物",
+      "浸润直肠外膜层"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 186,
+    "name": "慢性胃溃疡",
+    "category": "大体标本",
+    "slide_num": 216,
+    "images": [
+      "gross_image29.jpg",
+      "gross_image30.jpg"
+    ],
+    "key_features": [
+      "鉴别要点：",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐",
+      "胃小弯近幽门部",
+      "椭圆形，较",
+      "边缘整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 187,
+    "name": "胃（腺）癌",
+    "category": "大体标本",
+    "slide_num": 217,
+    "images": [
+      "gross_image121.jpg",
+      "gross_image122.jpg"
+    ],
+    "key_features": [
+      "火山口状",
+      "边缘不整齐"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 188,
+    "name": "急性出血性胰腺炎",
+    "category": "大体标本",
+    "slide_num": 218,
+    "images": [
+      "gross_image123.jpg",
+      "gross_image124.jpg"
+    ],
+    "key_features": [
+      "出血灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 189,
+    "name": "急性化脓性阑尾炎",
+    "category": "大体标本",
+    "slide_num": 219,
+    "images": [
+      "gross_image58.jpg",
+      "gross_image59.jpg"
+    ],
+    "key_features": [
+      "化脓性，粘膜脱落"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 190,
+    "name": "慢性肥厚性胃炎",
+    "category": "大体标本",
+    "slide_num": 220,
+    "images": [
+      "gross_image125.jpg",
+      "gross_image126.jpg"
+    ],
+    "key_features": [
+      "胃表面像脑回"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 191,
+    "name": "急性细菌性菌痢",
+    "category": "大体标本",
+    "slide_num": 221,
+    "images": [
+      "gross_image174.jpg",
+      "gross_image175.jpg"
+    ],
+    "key_features": [
+      "假膜形成"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 192,
+    "name": "肠血吸虫病早晚两期",
+    "category": "大体标本",
+    "slide_num": 222,
+    "images": [
+      "gross_image176.jpg",
+      "gross_image177.jpg"
+    ],
+    "key_features": [
+      "早期，散在点状表浅",
+      "晚期愈合形成息肉"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 193,
+    "name": "阿米巴痢疾性肠",
+    "category": "大体标本",
+    "slide_num": 223,
+    "images": [
+      "gross_image178.jpg",
+      "gross_image179.jpg"
+    ],
+    "key_features": [
+      "散在点状（烧瓶状腔隙）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 194,
+    "name": "伤寒回肠",
+    "category": "大体标本",
+    "slide_num": 224,
+    "images": [
+      "gross_image180.jpg"
+    ],
+    "key_features": [
+      "与肠长轴平行隆起物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 195,
+    "name": "伤寒坏死结痂期",
+    "category": "大体标本",
+    "slide_num": 225,
+    "images": [
+      "gross_image181.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 196,
+    "name": "脑脓肿",
+    "category": "大体标本",
+    "slide_num": 227,
+    "images": [
+      "gross_image23.jpg",
+      "gross_image24.jpg"
+    ],
+    "key_features": [
+      "脓肿",
+      "中央性液化性坏死",
+      "脓液流失，留脓腔，边界清楚"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 197,
+    "name": "脑出血",
+    "category": "大体标本",
+    "slide_num": 228,
+    "images": [
+      "gross_image213.jpg"
+    ],
+    "key_features": [
+      "暗红出血灶",
+      "可进入侧脑室"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 198,
+    "name": "脑动脉粥样硬化",
+    "category": "大体标本",
+    "slide_num": 229,
+    "images": [
+      "gross_image95.jpg",
+      "gross_image96.jpg",
+      "gross_image97.jpg"
+    ],
+    "key_features": [
+      "动脉粥样斑块形成"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 199,
+    "name": "脑出血",
+    "category": "大体标本",
+    "slide_num": 230,
+    "images": [
+      "gross_image38.jpg"
+    ],
+    "key_features": [
+      "出血灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 200,
+    "name": "化脓性脑膜炎（流脑",
+    "category": "大体标本",
+    "slide_num": 231,
+    "images": [
+      "gross_image164.jpg",
+      "gross_image165.jpg"
+    ],
+    "key_features": [
+      "脑膜脱落"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 201,
+    "name": "结核性脑膜炎",
+    "category": "大体标本",
+    "slide_num": 232,
+    "images": [
+      "gross_image200.jpg",
+      "gross_image201.jpg"
+    ],
+    "key_features": [
+      "颅底结核灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 202,
+    "name": "小脑扁桃体疝",
+    "category": "大体标本",
+    "slide_num": 233,
+    "images": [
+      "gross_image166.jpg"
+    ],
+    "key_features": [
+      "小脑扁桃体疝"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 203,
+    "name": "炭疽型脑膜炎",
+    "category": "大体标本",
+    "slide_num": 234,
+    "images": [
+      "gross_image167.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 204,
+    "name": "乙型脑炎",
+    "category": "大体标本",
+    "slide_num": 235,
+    "images": [
+      "gross_image168.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 205,
+    "name": "脑积水",
+    "category": "大体标本",
+    "slide_num": 236,
+    "images": [
+      "gross_image169.jpg"
+    ],
+    "key_features": [
+      "侧脑室变宽"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 206,
+    "name": "皮肤乳头状瘤",
+    "category": "大体标本",
+    "slide_num": 238,
+    "images": [
+      "gross_image63.jpg"
+    ],
+    "key_features": [
+      "皮肤",
+      "外生性生长",
+      "真皮分界清楚",
+      "瘤组织",
+      "乳头状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 207,
+    "name": "子宫颈鳞状细胞癌",
+    "category": "大体标本",
+    "slide_num": 239,
+    "images": [
+      "gross_image64.jpg"
+    ],
+    "key_features": [
+      "子宫颈鳞状上皮",
+      "外生生长，境界不清",
+      "肿瘤呈",
+      "菜花状",
+      "色灰白，出血坏死，浸润破坏宫颈部，阴道壁"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 208,
+    "name": "阴茎癌",
+    "category": "大体标本",
+    "slide_num": 240,
+    "images": [
+      "gross_image65.jpg"
+    ],
+    "key_features": [
+      "龟头",
+      "鳞状上皮",
+      "外生浸润生长，境界不清",
+      "肿瘤呈",
+      "菜花状",
+      "表面溃烂。切面无包膜，以侵犯阴茎海绵体部"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 209,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 241,
+    "images": [
+      "gross_image66.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长",
+      "有完整包膜",
+      "组织多",
+      "房囊性",
+      "灰白色，腔内充满",
+      "蓝色胶东样物体"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 210,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 242,
+    "images": [
+      "gross_image214.jpg",
+      "gross_image215.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 211,
+    "name": "卵巢浆液性乳头状囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 243,
+    "images": [
+      "gross_image67.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长，有完整包膜",
+      "切面呈单个或较大囊腔",
+      "囊壁",
+      "菜花状瘤组织，囊腔浆液"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 212,
+    "name": "脂肪瘤",
+    "category": "大体标本",
+    "slide_num": 244,
+    "images": [
+      "gross_image68.jpg",
+      "gross_image69.jpg"
+    ],
+    "key_features": [
+      "膨胀性生长",
+      "完整纤维包膜",
+      "分叶状和结节状",
+      "与正常",
+      "脂肪相似",
+      "灰白色纤维间隔"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 213,
+    "name": "皮肤纤维肉瘤",
+    "category": "大体标本",
+    "slide_num": 245,
+    "images": [
+      "gross_image70.jpg"
+    ],
+    "key_features": [
+      "皮下",
+      "浸润生长",
+      "边界清楚，皮肤腐蚀",
+      "表皮巨块，质软，少纤维组织",
+      "细腻成",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 214,
+    "name": "乳腺癌（正面",
+    "category": "大体标本",
+    "slide_num": 246,
+    "images": [
+      "gross_image71.jpg",
+      "gross_image72.jpg"
+    ],
+    "key_features": [
+      "乳头下陷",
+      "橘皮状外观",
+      "浸润生长，边界不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 215,
+    "name": "乳腺癌（切面",
+    "category": "大体标本",
+    "slide_num": 247,
+    "images": [
+      "gross_image73.jpg",
+      "gross_image74.jpg"
+    ],
+    "key_features": [
+      "切面脂肪组织大块浸润",
+      "肿瘤下届边界不清",
+      "蟹足状",
+      "灰黑色出血坏色灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 216,
+    "name": "卵巢囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 248,
+    "images": [
+      "gross_image83.jpg"
+    ],
+    "key_features": [
+      "肿瘤椭圆",
+      "包膜完整",
+      "切面单房多房，囊壁颗粒，结节",
+      "囊内成分复杂（皮脂毛发）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 217,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 249,
+    "images": [
+      "gross_image84.jpg",
+      "gross_image85.jpg"
+    ],
+    "key_features": [
+      "粘膜肌面浆膜面下面",
+      "个灰白结节",
+      "切面灰白灰红",
+      "编织状，旋涡状排列"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 218,
+    "name": "乳房",
+    "category": "大体标本",
+    "slide_num": 250,
+    "images": [
+      "gross_image86.jpg"
+    ],
+    "key_features": [
+      "乳房结节状肿物",
+      "界限清楚。有完整包膜"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 219,
+    "name": "骨肉瘤",
+    "category": "大体标本",
+    "slide_num": 251,
+    "images": [
+      "gross_image91.jpg",
+      "gross_image92.jpg"
+    ],
+    "key_features": [
+      "骨膜，骨髓摧毁，肿瘤细胞",
+      "剖面灰白灰黄",
+      "软骨组织和骨组织"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 220,
+    "name": "弥漫性非毒性甲状腺肿（胶样期",
+    "category": "大体标本",
+    "slide_num": 253,
+    "images": [
+      "gross_image154.jpg",
+      "gross_image155.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 221,
+    "name": "结节性甲状腺肿",
+    "category": "大体标本",
+    "slide_num": 254,
+    "images": [
+      "gross_image156.jpg",
+      "gross_image157.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 222,
+    "name": "毒性甲状腺肿",
+    "category": "大体标本",
+    "slide_num": 255,
+    "images": [
+      "gross_image158.jpg",
+      "gross_image159.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 223,
+    "name": "甲状腺乳头状腺癌",
+    "category": "大体标本",
+    "slide_num": 256,
+    "images": [
+      "gross_image160.jpg",
+      "gross_image161.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 224,
+    "name": "甲状腺腺瘤",
+    "category": "大体标本",
+    "slide_num": 257,
+    "images": [
+      "gross_image162.jpg",
+      "gross_image163.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 225,
+    "name": "脾包膜玻璃样变",
+    "category": "大体标本",
+    "slide_num": 259,
+    "images": [
+      "gross_image14.jpg",
+      "gross_image15.jpg"
+    ],
+    "key_features": [
+      "包膜增厚灰白色",
+      "半透明毛玻璃状",
+      "质地硬，糖衣脾"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 226,
+    "name": "脾贫血性坏死",
+    "category": "大体标本",
+    "slide_num": 260,
+    "images": [
+      "gross_image19.jpg",
+      "gross_image20.jpg"
+    ],
+    "key_features": [
+      "灰白色三角形坏死灶",
+      "界限清楚，周围有棕黄色条带围绕"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 227,
+    "name": "足干性坏疽",
+    "category": "大体标本",
+    "slide_num": 261,
+    "images": [
+      "gross_image25.jpg"
+    ],
+    "key_features": [
+      "坏死足趾足背僵硬，黑色",
+      "与正常标本分解清楚。恶臭"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 228,
+    "name": "足湿性坏疽",
+    "category": "大体标本",
+    "slide_num": 262,
+    "images": [
+      "gross_image26.jpg"
+    ],
+    "key_features": [
+      "足，部分小腿坏死，足趾高度膨胀潮湿，灰黑",
+      "边界不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 229,
+    "name": "疤痕疙瘩",
+    "category": "大体标本",
+    "slide_num": 263,
+    "images": [
+      "gross_image31.jpg"
+    ],
+    "key_features": [
+      "过度生长的疤痕组织",
+      "表面覆盖表皮组织，质硬，灰白色束状纤维"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 230,
+    "name": "血栓",
+    "category": "大体标本",
+    "slide_num": 264,
+    "images": [
+      "gross_image42.jpg"
+    ],
+    "key_features": [
+      "圆柱状体充满管腔",
+      "血栓表面粗糙无光泽",
+      "红白相间结构"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 231,
+    "name": "气管白喉",
+    "category": "大体标本",
+    "slide_num": 265,
+    "images": [
+      "gross_image61.jpg",
+      "gross_image62.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 232,
+    "name": "慢性扁桃体炎",
+    "category": "大体标本",
+    "slide_num": 266,
+    "images": [
+      "gross_image54.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 233,
+    "name": "骨关节结核",
+    "category": "大体标本",
+    "slide_num": 268,
+    "images": [
+      "gross_image202.jpg"
+    ],
+    "key_features": [
+      "骨关节出有结核灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 234,
+    "name": "骨肉瘤",
+    "category": "大体标本",
+    "slide_num": 269,
+    "images": [
+      "gross_image91.jpg",
+      "gross_image92.jpg"
+    ],
+    "key_features": [
+      "骨膜，骨髓摧毁，肿瘤细胞",
+      "剖面灰白灰黄",
+      "软骨组织和骨组织"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 235,
+    "name": "骨结核",
+    "category": "大体标本",
+    "slide_num": 270,
+    "images": [
+      "gross_image216.jpg",
+      "gross_image217.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 236,
+    "name": "骨肉瘤",
+    "category": "大体标本",
+    "slide_num": 271,
+    "images": [
+      "gross_image218.jpg",
+      "gross_image219.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 237,
+    "name": "骨肉瘤",
+    "category": "大体标本",
+    "slide_num": 272,
+    "images": [
+      "gross_image220.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 238,
+    "name": "亚急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 274,
+    "images": [
+      "gross_image133.jpg",
+      "gross_image134.jpg"
+    ],
+    "key_features": [
+      "有散在结节状",
+      "但是弥散四周"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 239,
+    "name": "小结节型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 275,
+    "images": [
+      "gross_image135.jpg"
+    ],
+    "key_features": [
+      "散在密集小结节",
+      "纤维间隔明显"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 240,
+    "name": "胆汁型肝硬化（门脉性",
+    "category": "大体标本",
+    "slide_num": 276,
+    "images": [
+      "gross_image138.jpg",
+      "gross_image139.jpg"
+    ],
+    "key_features": [
+      "淤胆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 241,
+    "name": "血吸虫病肝",
+    "category": "大体标本",
+    "slide_num": 277,
+    "images": [
+      "gross_image170.jpg",
+      "gross_image171.jpg"
+    ],
+    "key_features": [
+      "干线型肝硬化",
+      "硬、小、轻",
+      "表面浅沟纹，分叶状",
+      "切面增生的纤维结缔组织",
+      "沿门静脉分支呈树枝状分布"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 242,
+    "name": "血吸虫性肝硬化",
+    "category": "大体标本",
+    "slide_num": 278,
+    "images": [
+      "gross_image221.jpg"
+    ],
+    "key_features": [
+      "干线型肝硬化",
+      "硬、小、轻",
+      "表面浅沟纹，分叶状",
+      "切面增生的纤维结缔组织",
+      "沿门静脉分支呈树枝状分布"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 243,
+    "name": "亚急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 279,
+    "images": [
+      "gross_image222.jpg",
+      "gross_image223.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 244,
+    "name": "亚急性重型肝炎",
+    "category": "大体标本",
+    "slide_num": 280,
+    "images": [
+      "gross_image224.jpg",
+      "gross_image225.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 245,
+    "name": "小结节性肝硬化",
+    "category": "大体标本",
+    "slide_num": 281,
+    "images": [
+      "gross_image226.jpg",
+      "gross_image227.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 246,
+    "name": "小结节性肝硬化",
+    "category": "大体标本",
+    "slide_num": 282,
+    "images": [
+      "gross_image228.jpg",
+      "gross_image229.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 247,
+    "name": "胆汁性肝硬化",
+    "category": "大体标本",
+    "slide_num": 283,
+    "images": [
+      "gross_image230.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 248,
+    "name": "多发性肺脓肿",
+    "category": "大体标本",
+    "slide_num": 285,
+    "images": [
+      "gross_image56.jpg",
+      "gross_image57.jpg"
+    ],
+    "key_features": [
+      "白色脓肿灶",
+      "散在多发"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 249,
+    "name": "骨肉瘤肺转移",
+    "category": "大体标本",
+    "slide_num": 286,
+    "images": [
+      "gross_image81.jpg",
+      "gross_image82.jpg"
+    ],
+    "key_features": [
+      "肺散在",
+      "大小不一圆形瘤结节",
+      "边界清楚，无包膜，细腻",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 250,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 287,
+    "images": [
+      "gross_image115.jpg",
+      "gross_image116.jpg"
+    ],
+    "key_features": [
+      "以细支气管为中心",
+      "散在点状",
+      "注意",
+      "与脓肿灶进行比较，一般很难鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 251,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 288,
+    "images": [
+      "gross_image184.jpg",
+      "gross_image185.jpg"
+    ],
+    "key_features": [
+      "弥漫性点状粟粒白色病变",
+      "血路转移"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 252,
+    "name": "肺脓肿",
+    "category": "大体标本",
+    "slide_num": 289,
+    "images": [
+      "gross_image231.jpg",
+      "gross_image232.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 253,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 290,
+    "images": [
+      "gross_image233.jpg",
+      "gross_image234.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 254,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 291,
+    "images": [
+      "gross_image235.jpg",
+      "gross_image236.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 255,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 292,
+    "images": [
+      "gross_image237.jpg",
+      "gross_image238.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 256,
+    "name": "急性粟粒性肺结核",
+    "category": "大体标本",
+    "slide_num": 293,
+    "images": [
+      "gross_image239.jpg",
+      "gross_image240.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 257,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 294,
+    "images": [
+      "gross_image241.jpg",
+      "gross_image242.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 258,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 295,
+    "images": [
+      "gross_image243.jpg",
+      "gross_image244.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 259,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 296,
+    "images": [
+      "gross_image245.jpg",
+      "gross_image246.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 260,
+    "name": "小叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 297,
+    "images": [
+      "gross_image247.jpg",
+      "gross_image248.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 261,
+    "name": "骨肉瘤转移至肺",
+    "category": "大体标本",
+    "slide_num": 298,
+    "images": [
+      "gross_image249.jpg",
+      "gross_image250.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 262,
+    "name": "骨肉瘤转移至肺",
+    "category": "大体标本",
+    "slide_num": 299,
+    "images": [
+      "gross_image251.jpg",
+      "gross_image252.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 263,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 301,
+    "images": [
+      "gross_image27.jpg",
+      "gross_image28.jpg"
+    ],
+    "key_features": [
+      "体积变小，变硬，实质变，灰白条索状增生",
+      "厚壁空洞",
+      "由内向外，干酪样坏死物，肉芽组织，纤维结缔组织",
+      "散在不等",
+      "干酪样坏死灶，肺结核",
+      "散在空洞",
+      "胸膜增厚，脏壁黏连"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 264,
+    "name": "肺气肿",
+    "category": "大体标本",
+    "slide_num": 302,
+    "images": [
+      "gross_image109.jpg",
+      "gross_image110.jpg"
+    ],
+    "key_features": [
+      "病灶",
+      "颜色变淡（缺血）",
+      "肺泡腔融合了",
+      "注意",
+      "：融合的肺泡腔不要与支气管混淆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 265,
+    "name": "支气管扩张",
+    "category": "大体标本",
+    "slide_num": 303,
+    "images": [
+      "gross_image111.jpg",
+      "gross_image112.jpg"
+    ],
+    "key_features": [
+      "管腔结构保持完整",
+      "支气管扩张",
+      "注意",
+      "与慢纤空的区别鉴别"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 266,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 304,
+    "images": [
+      "gross_image253.jpg",
+      "gross_image254.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 267,
+    "name": "慢性纤维性空洞性肺结核",
+    "category": "大体标本",
+    "slide_num": 305,
+    "images": [
+      "gross_image255.jpg",
+      "gross_image256.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 268,
+    "name": "支气管扩张",
+    "category": "大体标本",
+    "slide_num": 306,
+    "images": [
+      "gross_image257.jpg",
+      "gross_image258.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 269,
+    "name": "支气管扩张",
+    "category": "大体标本",
+    "slide_num": 307,
+    "images": [
+      "gross_image259.jpg",
+      "gross_image260.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 270,
+    "name": "肺出血性梗死",
+    "category": "大体标本",
+    "slide_num": 308,
+    "images": [
+      "gross_image261.jpg",
+      "gross_image262.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 271,
+    "name": "肺气肿",
+    "category": "大体标本",
+    "slide_num": 309,
+    "images": [
+      "gross_image263.jpg",
+      "gross_image264.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 272,
+    "name": "原发性颗粒性固缩肾",
+    "category": "大体标本",
+    "slide_num": 311,
+    "images": [
+      "gross_image100.jpg",
+      "gross_image101.jpg"
+    ],
+    "key_features": [
+      "肾表面均一细小颗粒状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 273,
+    "name": "慢性肾小球肾炎",
+    "category": "大体标本",
+    "slide_num": 312,
+    "images": [
+      "gross_image146.jpg",
+      "gross_image147.jpg"
+    ],
+    "key_features": [
+      "大小",
+      "均一散在细颗粒"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 274,
+    "name": "慢性肾盂肾炎",
+    "category": "大体标本",
+    "slide_num": 313,
+    "images": [
+      "gross_image148.jpg",
+      "gross_image149.jpg"
+    ],
+    "key_features": [
+      "间质增生",
+      "肾表面瘢痕状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 275,
+    "name": "颗粒型肾萎缩",
+    "category": "大体标本",
+    "slide_num": 314,
+    "images": [
+      "gross_image265.jpg",
+      "gross_image266.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 276,
+    "name": "瘢痕型肾萎缩",
+    "category": "大体标本",
+    "slide_num": 315,
+    "images": [
+      "gross_image267.jpg",
+      "gross_image268.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 277,
+    "name": "瘢痕型肾萎缩",
+    "category": "大体标本",
+    "slide_num": 316,
+    "images": [
+      "gross_image269.jpg",
+      "gross_image270.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 278,
+    "name": "多发性肾脓肿",
+    "category": "大体标本",
+    "slide_num": 318,
+    "images": [
+      "gross_image55.jpg"
+    ],
+    "key_features": [
+      "散在灰白脓肿灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 279,
+    "name": "慢性肾结核",
+    "category": "大体标本",
+    "slide_num": 319,
+    "images": [
+      "gross_image198.jpg",
+      "gross_image199.jpg"
+    ],
+    "key_features": [
+      "干酪样坏死？"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 280,
+    "name": "肾结核",
+    "category": "大体标本",
+    "slide_num": 320,
+    "images": [
+      "gross_image271.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 281,
+    "name": "肾脓肿",
+    "category": "大体标本",
+    "slide_num": 321,
+    "images": [
+      "gross_image272.jpg",
+      "gross_image273.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 282,
+    "name": "肾脓肿",
+    "category": "大体标本",
+    "slide_num": 322,
+    "images": [
+      "gross_image274.jpg",
+      "gross_image275.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 283,
+    "name": "肾脓肿",
+    "category": "大体标本",
+    "slide_num": 323,
+    "images": [
+      "gross_image276.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 284,
+    "name": "结核性胸膜炎",
+    "category": "大体标本",
+    "slide_num": 325,
+    "images": [
+      "gross_image194.jpg",
+      "gross_image195.jpg"
+    ],
+    "key_features": [
+      "胸膜增厚",
+      "白色结核病灶"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 285,
+    "name": "脓胸",
+    "category": "大体标本",
+    "slide_num": 327,
+    "images": [
+      "gross_image280.jpg",
+      "gross_image281.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 286,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 329,
+    "images": [
+      "gross_image66.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长",
+      "有完整包膜",
+      "组织多",
+      "房囊性",
+      "灰白色，腔内充满",
+      "蓝色胶东样物体"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 287,
+    "name": "卵巢浆液性乳头状囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 330,
+    "images": [
+      "gross_image67.jpg"
+    ],
+    "key_features": [
+      "卵巢表面大小不等结节",
+      "膨胀性生长，有完整包膜",
+      "切面呈单个或较大囊腔",
+      "囊壁",
+      "菜花状瘤组织，囊腔浆液"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 288,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 331,
+    "images": [
+      "gross_image84.jpg",
+      "gross_image85.jpg"
+    ],
+    "key_features": [
+      "粘膜肌面浆膜面下面",
+      "个灰白结节",
+      "切面灰白灰红",
+      "编织状，旋涡状排列"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 289,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 332,
+    "images": [
+      "gross_image214.jpg",
+      "gross_image215.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 290,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 333,
+    "images": [
+      "gross_image282.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 291,
+    "name": "卵巢粘液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 334,
+    "images": [
+      "gross_image283.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 292,
+    "name": "卵巢浆液性囊腺瘤",
+    "category": "大体标本",
+    "slide_num": 335,
+    "images": [
+      "gross_image284.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 293,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 336,
+    "images": [
+      "gross_image285.jpg",
+      "gross_image286.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 294,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 337,
+    "images": [
+      "gross_image287.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 295,
+    "name": "子宫平滑肌瘤",
+    "category": "大体标本",
+    "slide_num": 338,
+    "images": [
+      "gross_image288.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 296,
+    "name": "皮肤乳头状瘤",
+    "category": "大体标本",
+    "slide_num": 340,
+    "images": [
+      "gross_image63.jpg"
+    ],
+    "key_features": [
+      "皮肤",
+      "外生性生长",
+      "真皮分界清楚",
+      "瘤组织",
+      "乳头状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 297,
+    "name": "脂肪瘤",
+    "category": "大体标本",
+    "slide_num": 341,
+    "images": [
+      "gross_image68.jpg",
+      "gross_image69.jpg"
+    ],
+    "key_features": [
+      "膨胀性生长",
+      "完整纤维包膜",
+      "分叶状和结节状",
+      "与正常",
+      "脂肪相似",
+      "灰白色纤维间隔"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 298,
+    "name": "皮肤纤维肉瘤",
+    "category": "大体标本",
+    "slide_num": 342,
+    "images": [
+      "gross_image70.jpg"
+    ],
+    "key_features": [
+      "皮下",
+      "浸润生长",
+      "边界清楚，皮肤腐蚀",
+      "表皮巨块，质软，少纤维组织",
+      "细腻成",
+      "鱼肉状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 299,
+    "name": "乳房",
+    "category": "大体标本",
+    "slide_num": 343,
+    "images": [
+      "gross_image86.jpg"
+    ],
+    "key_features": [
+      "乳房结节状肿物",
+      "界限清楚。有完整包膜"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 300,
+    "name": "弥漫性非毒性甲状腺肿（胶样期",
+    "category": "大体标本",
+    "slide_num": 344,
+    "images": [
+      "gross_image154.jpg",
+      "gross_image155.jpg"
+    ],
+    "key_features": [
+      "胶东状？"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 301,
+    "name": "甲状腺腺瘤",
+    "category": "大体标本",
+    "slide_num": 345,
+    "images": [
+      "gross_image162.jpg",
+      "gross_image163.jpg"
+    ],
+    "key_features": [
+      "包膜完整，胶东状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 302,
+    "name": "皮肤纤维瘤？肉瘤",
+    "category": "大体标本",
+    "slide_num": 346,
+    "images": [
+      "gross_image289.jpg",
+      "gross_image290.jpg",
+      "gross_image291.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 303,
+    "name": "乳房",
+    "category": "大体标本",
+    "slide_num": 347,
+    "images": [
+      "gross_image292.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 304,
+    "name": "甲状腺腺瘤",
+    "category": "大体标本",
+    "slide_num": 348,
+    "images": [
+      "gross_image293.jpg",
+      "gross_image291.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 305,
+    "name": "胶样甲状腺肿",
+    "category": "大体标本",
+    "slide_num": 349,
+    "images": [
+      "gross_image294.jpg",
+      "gross_image295.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 306,
+    "name": "足干性坏疽",
+    "category": "大体标本",
+    "slide_num": 351,
+    "images": [
+      "gross_image25.jpg"
+    ],
+    "key_features": [
+      "坏死足趾足背僵硬，黑色",
+      "与正常标本分解清楚。恶臭"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 307,
+    "name": "足湿性坏疽",
+    "category": "大体标本",
+    "slide_num": 352,
+    "images": [
+      "gross_image26.jpg"
+    ],
+    "key_features": [
+      "足，部分小腿坏死，足趾高度膨胀潮湿，灰黑",
+      "边界不清"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 308,
+    "name": "足干性坏疽",
+    "category": "大体标本",
+    "slide_num": 353,
+    "images": [
+      "gross_image296.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 309,
+    "name": "足",
+    "category": "大体标本",
+    "slide_num": 354,
+    "images": [
+      "gross_image297.jpg",
+      "gross_image298.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 310,
+    "name": "足干性坏疽",
+    "category": "大体标本",
+    "slide_num": 355,
+    "images": [
+      "gross_image299.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 311,
+    "name": "肠结核",
+    "category": "大体标本",
+    "slide_num": 357,
+    "images": [
+      "gross_image300.jpg",
+      "gross_image301.jpg"
+    ],
+    "key_features": [
+      "与长轴垂直",
+      "鉴别要点：",
+      "与长轴平行",
+      "与长轴平行"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 312,
+    "name": "肠细菌性痢疾",
+    "category": "大体标本",
+    "slide_num": 358,
+    "images": [
+      "gross_image302.jpg",
+      "gross_image303.jpg"
+    ],
+    "key_features": [
+      "地图样溃疡",
+      "鉴别要点：",
+      "烧瓶状",
+      "烧瓶状"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 313,
+    "name": "亚急性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 360,
+    "images": [
+      "gross_image102.jpg",
+      "gross_image103.jpg",
+      "gross_image104.jpg"
+    ],
+    "key_features": [
+      "心瓣膜菜花状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 314,
+    "name": "初发性风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 361,
+    "images": [
+      "gross_image105.jpg",
+      "gross_image106.jpg"
+    ],
+    "key_features": [
+      "心瓣膜串珠状赘生物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 315,
+    "name": "风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 362,
+    "images": [
+      "gross_image304.jpg",
+      "gross_image305.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 316,
+    "name": "风湿性心内膜炎",
+    "category": "大体标本",
+    "slide_num": 364,
+    "images": [
+      "gross_image306.jpg",
+      "gross_image307.jpg",
+      "gross_image308.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 317,
+    "name": "急性出血性胰腺炎",
+    "category": "大体标本",
+    "slide_num": 365,
+    "images": [
+      "gross_image309.jpg",
+      "gross_image310.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 318,
+    "name": "多发性肝脓肿",
+    "category": "大体标本",
+    "slide_num": 366,
+    "images": [
+      "gross_image311.jpg",
+      "gross_image312.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 319,
+    "name": "肠出血性梗死",
+    "category": "大体标本",
+    "slide_num": 367,
+    "images": [
+      "gross_image313.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 320,
+    "name": "脑脓肿",
+    "category": "大体标本",
+    "slide_num": 368,
+    "images": [
+      "gross_image314.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 321,
+    "name": "大叶性肺炎",
+    "category": "大体标本",
+    "slide_num": 369,
+    "images": [
+      "gross_image315.jpg",
+      "gross_image316.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 322,
+    "name": "肺淤血",
+    "category": "大体标本",
+    "slide_num": 370,
+    "images": [
+      "gross_image317.jpg",
+      "gross_image318.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 323,
+    "name": "多发性肺脓肿",
+    "category": "大体标本",
+    "slide_num": 371,
+    "images": [
+      "gross_image319.jpg",
+      "gross_image320.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 324,
+    "name": "胆汁性肝硬化",
+    "category": "大体标本",
+    "slide_num": 372,
+    "images": [
+      "gross_image321.jpg",
+      "gross_image228.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 325,
+    "name": "肾小管上皮细胞水肿",
+    "category": "病理切片",
+    "slide_num": 5,
+    "images": [
+      "slide_image2.jpg"
+    ],
+    "key_features": [
+      "（间质）毛细血管受压，腔变小"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 326,
+    "name": "肾小管上皮细胞水肿",
+    "category": "病理切片",
+    "slide_num": 6,
+    "images": [
+      "slide_image3.jpg"
+    ],
+    "key_features": [
+      "（间质）毛细血管受压，腔变小"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 327,
+    "name": "肾小管上皮细胞水肿",
+    "category": "病理切片",
+    "slide_num": 7,
+    "images": [
+      "slide_image4.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 328,
+    "name": "肝脂肪变",
+    "category": "病理切片",
+    "slide_num": 8,
+    "images": [
+      "slide_image5.jpg"
+    ],
+    "key_features": [
+      "圆形空泡",
+      "索变粗增宽，排列紊乱",
+      "肝窦狭窄消失"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 329,
+    "name": "肝脂肪变",
+    "category": "病理切片",
+    "slide_num": 9,
+    "images": [
+      "slide_image6.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 330,
+    "name": "肝脂肪变",
+    "category": "病理切片",
+    "slide_num": 10,
+    "images": [
+      "slide_image7.jpg"
+    ],
+    "key_features": [
+      "（高倍）细胞核挤压到细胞边缘"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 331,
+    "name": "脾",
+    "category": "病理切片",
+    "slide_num": 11,
+    "images": [
+      "slide_image8.jpg"
+    ],
+    "key_features": [
+      "脾包膜明显增厚",
+      "纤维组织增生，玻璃样变"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 332,
+    "name": "脾",
+    "category": "病理切片",
+    "slide_num": 12,
+    "images": [
+      "slide_image9.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 333,
+    "name": "脾",
+    "category": "病理切片",
+    "slide_num": 13,
+    "images": [
+      "slide_image10.jpg"
+    ],
+    "key_features": [
+      "先识别脾脏正常结构（白红髓，脾中央动脉）壁厚腔小闭塞"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 334,
+    "name": "脾",
+    "category": "病理切片",
+    "slide_num": 14,
+    "images": [
+      "slide_image11.jpg"
+    ],
+    "key_features": [
+      "中央动脉壁厚，红染均匀折光蛋白质物质，腔窄闭塞",
+      "小动脉玻璃样变形成原因：",
+      "高血压",
+      "内膜缺氧，通透增加",
+      "血浆蛋白内膜沉积（红染物质）",
+      "致腔窄，外周阻力增加"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 335,
+    "name": "脾",
+    "category": "病理切片",
+    "slide_num": 15,
+    "images": [
+      "slide_image12.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 336,
+    "name": "肾动脉硬化",
+    "category": "病理切片",
+    "slide_num": 16,
+    "images": [
+      "slide_image13.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 337,
+    "name": "肾动脉硬化",
+    "category": "病理切片",
+    "slide_num": 17,
+    "images": [
+      "slide_image14.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 338,
+    "name": "肾动脉硬化",
+    "category": "病理切片",
+    "slide_num": 18,
+    "images": [
+      "slide_image15.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 339,
+    "name": "淋巴结结核",
+    "category": "病理切片",
+    "slide_num": 21,
+    "images": [
+      "slide_image17.jpg"
+    ],
+    "key_features": [
+      "淋巴结大部分结构已破坏，中央有干酪样坏死，周围有",
+      "langhans",
+      "巨细胞和上皮样细胞浸润，淋巴细胞浸润。（结核结节！）",
+      "干酪样坏死相较于凝固性坏死：",
+      "程度更深，组织轮廓不见了"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 340,
+    "name": "淋巴结结核",
+    "category": "病理切片",
+    "slide_num": 22,
+    "images": [
+      "slide_image18.jpg",
+      "slide_image19.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 341,
+    "name": "肉芽组织",
+    "category": "病理切片",
+    "slide_num": 23,
+    "images": [
+      "slide_image20.jpg"
+    ],
+    "key_features": [
+      "胃溃疡的层次",
+      "由表及深：炎性渗出物，坏死组织，肉芽组织，瘢痕组织",
+      "1.",
+      "新生薄壁",
+      "毛细血管",
+      "增生",
+      "成纤维细胞"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 342,
+    "name": "肉芽组织",
+    "category": "病理切片",
+    "slide_num": 24,
+    "images": [
+      "slide_image21.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 343,
+    "name": "白色血栓",
+    "category": "病理切片",
+    "slide_num": 26,
+    "images": [
+      "slide_image22.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 344,
+    "name": "混合血栓",
+    "category": "病理切片",
+    "slide_num": 27,
+    "images": [
+      "slide_image23.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 345,
+    "name": "急性肺淤血",
+    "category": "病理切片",
+    "slide_num": 28,
+    "images": [
+      "slide_image24.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 346,
+    "name": "急性肺淤血",
+    "category": "病理切片",
+    "slide_num": 29,
+    "images": [
+      "slide_image25.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 347,
+    "name": "急性",
+    "category": "病理切片",
+    "slide_num": 30,
+    "images": [
+      "slide_image26.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 348,
+    "name": "慢性肺淤血",
+    "category": "病理切片",
+    "slide_num": 31,
+    "images": [
+      "slide_image27.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 349,
+    "name": "慢性肺淤血",
+    "category": "病理切片",
+    "slide_num": 32,
+    "images": [
+      "slide_image28.jpg",
+      "slide_image29.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 350,
+    "name": "慢性肺淤血",
+    "category": "病理切片",
+    "slide_num": 33,
+    "images": [
+      "slide_image30.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 351,
+    "name": "急性肝淤血",
+    "category": "病理切片",
+    "slide_num": 34,
+    "images": [
+      "slide_image31.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 352,
+    "name": "急性肝淤血",
+    "category": "病理切片",
+    "slide_num": 35,
+    "images": [
+      "slide_image32.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 353,
+    "name": "急性肝淤血",
+    "category": "病理切片",
+    "slide_num": 36,
+    "images": [
+      "slide_image33.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 354,
+    "name": "慢性肝淤血",
+    "category": "病理切片",
+    "slide_num": 37,
+    "images": [
+      "slide_image34.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 355,
+    "name": "慢性肝淤血",
+    "category": "病理切片",
+    "slide_num": 38,
+    "images": [
+      "slide_image35.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 356,
+    "name": "慢性肝淤血",
+    "category": "病理切片",
+    "slide_num": 39,
+    "images": [
+      "slide_image36.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 357,
+    "name": "肺出血性梗死",
+    "category": "病理切片",
+    "slide_num": 40,
+    "images": [
+      "slide_image37.jpg"
+    ],
+    "key_features": [
+      "肉眼下，切片一半粉红状（梗死区）",
+      "特点：肺泡轮廓还在",
+      "红细胞",
+      "充血出血带（交界处）"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 358,
+    "name": "肺出血性梗死",
+    "category": "病理切片",
+    "slide_num": 41,
+    "images": [
+      "slide_image38.jpg"
+    ],
+    "key_features": [
+      "陈旧肺梗死还有纤维素化",
+      "纤维素性胸膜炎"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 359,
+    "name": "纤维",
+    "category": "病理切片",
+    "slide_num": 43,
+    "images": [
+      "slide_image39.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 360,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 44,
+    "images": [
+      "slide_image40.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 361,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 45,
+    "images": [
+      "slide_image41.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 362,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 46,
+    "images": [
+      "slide_image42.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 363,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 47,
+    "images": [
+      "slide_image43.jpg",
+      "slide_image44.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 364,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 48,
+    "images": [
+      "slide_image45.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 365,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 49,
+    "images": [
+      "slide_image46.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 366,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 50,
+    "images": [
+      "slide_image47.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 367,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 51,
+    "images": [
+      "slide_image48.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 368,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 52,
+    "images": [
+      "slide_image49.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 369,
+    "name": "多发性肾脓肿",
+    "category": "病理切片",
+    "slide_num": 53,
+    "images": [
+      "slide_image50.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 370,
+    "name": "急性化脓性阑尾炎",
+    "category": "病理切片",
+    "slide_num": 54,
+    "images": [
+      "slide_image51.jpg"
+    ],
+    "key_features": [
+      "阑尾腔：内有脓细胞",
+      "浆液渗出",
+      "红细胞",
+      "阑尾粘膜上皮坏死脱落，形成缺损",
+      "阑尾各层血管充血",
+      "中性粒细胞弥"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 371,
+    "name": "阑尾炎",
+    "category": "病理切片",
+    "slide_num": 55,
+    "images": [
+      "slide_image52.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 372,
+    "name": "阑尾炎",
+    "category": "病理切片",
+    "slide_num": 56,
+    "images": [
+      "slide_image53.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 373,
+    "name": "异物肉芽肿",
+    "category": "病理切片",
+    "slide_num": 57,
+    "images": [
+      "slide_image54.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 374,
+    "name": "异物肉芽肿",
+    "category": "病理切片",
+    "slide_num": 58,
+    "images": [
+      "slide_image55.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 375,
+    "name": "异物肉芽肿",
+    "category": "病理切片",
+    "slide_num": 59,
+    "images": [
+      "slide_image56.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 376,
+    "name": "皮肤乳头状瘤",
+    "category": "病理切片",
+    "slide_num": 61,
+    "images": [
+      "slide_image57.jpg",
+      "slide_image58.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 377,
+    "name": "皮肤病变",
+    "category": "病理切片",
+    "slide_num": 62,
+    "images": [
+      "slide_image59.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 378,
+    "name": "皮肤病变",
+    "category": "病理切片",
+    "slide_num": 63,
+    "images": [
+      "slide_image60.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 379,
+    "name": "皮肤纤维瘤",
+    "category": "病理切片",
+    "slide_num": 64,
+    "images": [
+      "slide_image61.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 380,
+    "name": "皮肤纤维瘤",
+    "category": "病理切片",
+    "slide_num": 65,
+    "images": [
+      "slide_image62.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 381,
+    "name": "皮肤纤维瘤",
+    "category": "病理切片",
+    "slide_num": 66,
+    "images": [
+      "slide_image63.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 382,
+    "name": "皮肤纤维瘤",
+    "category": "病理切片",
+    "slide_num": 67,
+    "images": [
+      "slide_image64.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 383,
+    "name": "淋巴结转移性腺癌",
+    "category": "病理切片",
+    "slide_num": 68,
+    "images": [
+      "slide_image65.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 384,
+    "name": "淋巴结转移性癌",
+    "category": "病理切片",
+    "slide_num": 69,
+    "images": [
+      "slide_image66.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 385,
+    "name": "淋巴结转移性癌",
+    "category": "病理切片",
+    "slide_num": 70,
+    "images": [
+      "slide_image67.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 386,
+    "name": "常见肿瘤举例",
+    "category": "病理切片",
+    "slide_num": 72,
+    "images": [
+      "slide_image68.jpg",
+      "slide_image69.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 387,
+    "name": "乳腺纤维腺瘤",
+    "category": "病理切片",
+    "slide_num": 73,
+    "images": [
+      "slide_image70.jpg"
+    ],
+    "key_features": [
+      "瘤细胞由增生纤维组织",
+      "腺体构成",
+      "腺体形状不规则",
+      "与乳腺病的区别：有无完整包膜"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 388,
+    "name": "乳腺纤维腺瘤",
+    "category": "病理切片",
+    "slide_num": 74,
+    "images": [
+      "slide_image71.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 389,
+    "name": "鳞状细胞癌",
+    "category": "病理切片",
+    "slide_num": 75,
+    "images": [
+      "slide_image72.jpg"
+    ],
+    "key_features": [
+      "肿瘤组织巢团状排列",
+      "角化珠"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 390,
+    "name": "鳞状细胞癌",
+    "category": "病理切片",
+    "slide_num": 76,
+    "images": [
+      "slide_image73.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 391,
+    "name": "鳞状细胞癌",
+    "category": "病理切片",
+    "slide_num": 77,
+    "images": [
+      "slide_image74.jpg"
+    ],
+    "key_features": [
+      "排列与鳞状上皮类似",
+      "细胞多型性，核大，核清楚，异型",
+      "性明显"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 392,
+    "name": "结肠（直肠）高分化腺癌",
+    "category": "病理切片",
+    "slide_num": 78,
+    "images": [
+      "slide_image75.jpg"
+    ],
+    "key_features": [
+      "切片一侧正常结肠粘膜，一侧癌组织浸润破坏肌层"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 393,
+    "name": "常见肿瘤举例",
+    "category": "病理切片",
+    "slide_num": 79,
+    "images": [
+      "slide_image76.jpg",
+      "slide_image77.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 394,
+    "name": "结肠高分化腺癌",
+    "category": "病理切片",
+    "slide_num": 80,
+    "images": [
+      "slide_image78.jpg"
+    ],
+    "key_features": [
+      "肿瘤组织腺管状",
+      "筛管状排列",
+      "腺上皮相似",
+      "细胞结构异型性"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 395,
+    "name": "结肠高分化腺癌",
+    "category": "病理切片",
+    "slide_num": 81,
+    "images": [
+      "slide_image79.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 396,
+    "name": "胃印戒细胞癌",
+    "category": "病理切片",
+    "slide_num": 82,
+    "images": [
+      "slide_image80.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 397,
+    "name": "主动脉粥样硬化",
+    "category": "病理切片",
+    "slide_num": 84,
+    "images": [
+      "slide_image81.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 398,
+    "name": "主动脉粥样硬化",
+    "category": "病理切片",
+    "slide_num": 85,
+    "images": [
+      "slide_image82.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 399,
+    "name": "主动脉粥样硬化",
+    "category": "病理切片",
+    "slide_num": 86,
+    "images": [
+      "slide_image83.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 400,
+    "name": "风湿性心肌炎",
+    "category": "病理切片",
+    "slide_num": 89,
+    "images": [
+      "slide_image88.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 401,
+    "name": "Aschoff",
+    "category": "病理切片",
+    "slide_num": 90,
+    "images": [
+      "slide_image89.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 402,
+    "name": "风湿性心肌炎",
+    "category": "病理切片",
+    "slide_num": 91,
+    "images": [
+      "slide_image90.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 403,
+    "name": "风湿性心肌炎",
+    "category": "病理切片",
+    "slide_num": 92,
+    "images": [
+      "slide_image91.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 404,
+    "name": "慢性炎症",
+    "category": "病理切片",
+    "slide_num": 94,
+    "images": [
+      "slide_image92.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 405,
+    "name": "大叶性肺炎红色肝样变期",
+    "category": "病理切片",
+    "slide_num": 95,
+    "images": [
+      "slide_image93.jpg",
+      "slide_image24.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 406,
+    "name": "大叶性肺炎红色肝样变期",
+    "category": "病理切片",
+    "slide_num": 96,
+    "images": [
+      "slide_image94.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 407,
+    "name": "大叶性肺炎灰色肝样变期",
+    "category": "病理切片",
+    "slide_num": 97,
+    "images": [
+      "slide_image95.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 408,
+    "name": "大叶性肺炎",
+    "category": "病理切片",
+    "slide_num": 98,
+    "images": [
+      "slide_image96.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 409,
+    "name": "大叶性肺炎",
+    "category": "病理切片",
+    "slide_num": 99,
+    "images": [
+      "slide_image97.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 410,
+    "name": "小叶性肺炎",
+    "category": "病理切片",
+    "slide_num": 100,
+    "images": [
+      "slide_image98.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 411,
+    "name": "小叶性肺炎",
+    "category": "病理切片",
+    "slide_num": 101,
+    "images": [
+      "slide_image99.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 412,
+    "name": "小叶性肺炎",
+    "category": "病理切片",
+    "slide_num": 102,
+    "images": [
+      "slide_image100.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 413,
+    "name": "肺鳞癌",
+    "category": "病理切片",
+    "slide_num": 103,
+    "images": [
+      "slide_image101.jpg",
+      "slide_image102.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 414,
+    "name": "肺鳞癌",
+    "category": "病理切片",
+    "slide_num": 104,
+    "images": [
+      "slide_image103.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 415,
+    "name": "肺鳞癌",
+    "category": "病理切片",
+    "slide_num": 105,
+    "images": [
+      "slide_image104.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 416,
+    "name": "慢性支气管炎",
+    "category": "病理切片",
+    "slide_num": 106,
+    "images": [
+      "slide_image105.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 417,
+    "name": "胃溃疡",
+    "category": "病理切片",
+    "slide_num": 108,
+    "images": [
+      "slide_image106.jpg"
+    ],
+    "key_features": [
+      "胃溃疡的层次",
+      "由表及深：炎性渗出物，坏死组织，肉芽组织，瘢痕组织"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 418,
+    "name": "胃溃疡",
+    "category": "病理切片",
+    "slide_num": 109,
+    "images": [
+      "slide_image107.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 419,
+    "name": "胃溃疡",
+    "category": "病理切片",
+    "slide_num": 110,
+    "images": [
+      "slide_image108.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 420,
+    "name": "胃溃疡",
+    "category": "病理切片",
+    "slide_num": 111,
+    "images": [
+      "slide_image109.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 421,
+    "name": "胃溃疡",
+    "category": "病理切片",
+    "slide_num": 112,
+    "images": [
+      "slide_image110.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 422,
+    "name": "胃腺癌",
+    "category": "病理切片",
+    "slide_num": 113,
+    "images": [
+      "slide_image111.jpg",
+      "slide_image75.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 423,
+    "name": "胃腺癌",
+    "category": "病理切片",
+    "slide_num": 114,
+    "images": [
+      "slide_image112.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 424,
+    "name": "胃腺癌",
+    "category": "病理切片",
+    "slide_num": 115,
+    "images": [
+      "slide_image113.jpg",
+      "slide_image114.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 425,
+    "name": "急性化脓性阑尾炎",
+    "category": "病理切片",
+    "slide_num": 116,
+    "images": [
+      "slide_image51.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 426,
+    "name": "阑尾炎",
+    "category": "病理切片",
+    "slide_num": 117,
+    "images": [
+      "slide_image52.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 427,
+    "name": "阑尾炎",
+    "category": "病理切片",
+    "slide_num": 118,
+    "images": [
+      "slide_image53.jpg",
+      "slide_image115.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 428,
+    "name": "亚急性重型肝炎",
+    "category": "病理切片",
+    "slide_num": 120,
+    "images": [
+      "slide_image116.jpg"
+    ],
+    "key_features": [
+      "肝组织破坏",
+      "正常小叶结构消失"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 429,
+    "name": "亚急性重型肝炎",
+    "category": "病理切片",
+    "slide_num": 121,
+    "images": [
+      "slide_image117.jpg"
+    ],
+    "key_features": [
+      "有大量胆小管增生形成於胆"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 430,
+    "name": "亚急性重型肝炎",
+    "category": "病理切片",
+    "slide_num": 122,
+    "images": [
+      "slide_image118.jpg"
+    ],
+    "key_features": [
+      "结节性再生肝细胞"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 431,
+    "name": "亚急性重型肝炎",
+    "category": "病理切片",
+    "slide_num": 123,
+    "images": [
+      "slide_image119.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 432,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 124,
+    "images": [
+      "slide_image120.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 433,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 125,
+    "images": [
+      "slide_image121.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 434,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 126,
+    "images": [
+      "slide_image122.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 435,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 127,
+    "images": [
+      "slide_image123.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 436,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 128,
+    "images": [
+      "slide_image124.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 437,
+    "name": "肝硬化",
+    "category": "病理切片",
+    "slide_num": 129,
+    "images": [
+      "slide_image125.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 438,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 130,
+    "images": [
+      "slide_image126.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 439,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 131,
+    "images": [
+      "slide_image127.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 440,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 132,
+    "images": [
+      "slide_image128.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 441,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 133,
+    "images": [
+      "slide_image129.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 442,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 134,
+    "images": [
+      "slide_image130.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 443,
+    "name": "肝细胞癌",
+    "category": "病理切片",
+    "slide_num": 135,
+    "images": [
+      "slide_image131.jpg",
+      "slide_image132.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 444,
+    "name": "镜下：癌细胞呈腺管状排列，可分泌粘液，间质较多",
+    "category": "病理切片",
+    "slide_num": 136,
+    "images": [
+      "slide_image133.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 445,
+    "name": "急性弥漫性增生性肾小球肾炎",
+    "category": "病理切片",
+    "slide_num": 138,
+    "images": [
+      "slide_image134.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 446,
+    "name": "新月体性肾小球肾炎",
+    "category": "病理切片",
+    "slide_num": 139,
+    "images": [
+      "slide_image135.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 447,
+    "name": "急进性肾小球肾炎",
+    "category": "病理切片",
+    "slide_num": 140,
+    "images": [
+      "slide_image136.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 448,
+    "name": "新月体性肾小球肾炎",
+    "category": "病理切片",
+    "slide_num": 141,
+    "images": [
+      "slide_image137.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 449,
+    "name": "慢性肾小球肾炎（晚期）",
+    "category": "病理切片",
+    "slide_num": 142,
+    "images": [
+      "slide_image138.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 450,
+    "name": "慢性肾盂肾炎",
+    "category": "病理切片",
+    "slide_num": 145,
+    "images": [
+      "slide_image44.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 451,
+    "name": "弥漫性非毒性甲状腺肿",
+    "category": "病理切片",
+    "slide_num": 149,
+    "images": [
+      "slide_image145.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 452,
+    "name": "弥漫性非毒性甲状腺肿",
+    "category": "病理切片",
+    "slide_num": 150,
+    "images": [
+      "slide_image146.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 453,
+    "name": "结节性甲状腺肿",
+    "category": "病理切片",
+    "slide_num": 151,
+    "images": [
+      "slide_image147.jpg",
+      "slide_image148.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 454,
+    "name": "甲状腺腺瘤",
+    "category": "病理切片",
+    "slide_num": 152,
+    "images": [
+      "slide_image149.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 455,
+    "name": "甲状腺乳头状癌",
+    "category": "病理切片",
+    "slide_num": 153,
+    "images": [
+      "slide_image150.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 456,
+    "name": "甲状腺乳头状癌",
+    "category": "病理切片",
+    "slide_num": 154,
+    "images": [
+      "slide_image151.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 457,
+    "name": "甲状腺乳头状癌",
+    "category": "病理切片",
+    "slide_num": 155,
+    "images": [
+      "slide_image152.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 458,
+    "name": "甲状腺乳头状癌",
+    "category": "病理切片",
+    "slide_num": 156,
+    "images": [
+      "slide_image153.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 459,
+    "name": "流行性脑脊髓膜炎",
+    "category": "病理切片",
+    "slide_num": 158,
+    "images": [
+      "slide_image154.jpg"
+    ],
+    "key_features": [
+      "充血",
+      "蛛网膜下腔充满",
+      "脓性渗出物"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 460,
+    "name": "流行性乙型脑炎",
+    "category": "病理切片",
+    "slide_num": 159,
+    "images": [
+      "slide_image155.jpg"
+    ],
+    "key_features": [
+      "淋巴细胞套",
+      "卫星现象",
+      "嗜神经现象",
+      "筛状软化灶",
+      "胶质小结"
+    ],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 461,
+    "name": "流行性乙型脑炎",
+    "category": "病理切片",
+    "slide_num": 160,
+    "images": [
+      "slide_image156.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 462,
+    "name": "流行性乙型脑炎",
+    "category": "病理切片",
+    "slide_num": 161,
+    "images": [
+      "slide_image157.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 463,
+    "name": "流行性乙型脑炎（胶质结节",
+    "category": "病理切片",
+    "slide_num": 162,
+    "images": [
+      "slide_image158.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 464,
+    "name": "急性细菌性痢疾",
+    "category": "病理切片",
+    "slide_num": 164,
+    "images": [
+      "slide_image159.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 465,
+    "name": "细菌性痢疾",
+    "category": "病理切片",
+    "slide_num": 165,
+    "images": [
+      "slide_image160.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 466,
+    "name": "细菌性痢疾",
+    "category": "病理切片",
+    "slide_num": 166,
+    "images": [
+      "slide_image161.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 467,
+    "name": "正常组织（对照）",
+    "category": "病理切片",
+    "slide_num": 167,
+    "images": [
+      "slide_image162.jpg",
+      "slide_image163.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 468,
+    "name": "血吸虫肝硬化",
+    "category": "病理切片",
+    "slide_num": 168,
+    "images": [
+      "slide_image164.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 469,
+    "name": "血吸虫肝硬化",
+    "category": "病理切片",
+    "slide_num": 169,
+    "images": [
+      "slide_image165.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 470,
+    "name": "巨细胞病毒",
+    "category": "病理切片",
+    "slide_num": 172,
+    "images": [
+      "slide_image19.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 471,
+    "name": "肺结核",
+    "category": "病理切片",
+    "slide_num": 173,
+    "images": [
+      "slide_image167.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 472,
+    "name": "肺结核",
+    "category": "病理切片",
+    "slide_num": 174,
+    "images": [
+      "slide_image168.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 473,
+    "name": "肺结核",
+    "category": "病理切片",
+    "slide_num": 175,
+    "images": [
+      "slide_image169.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 474,
+    "name": "肺结核",
+    "category": "病理切片",
+    "slide_num": 176,
+    "images": [
+      "slide_image170.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  },
+  {
+    "id": 475,
+    "name": "肺结核",
+    "category": "病理切片",
+    "slide_num": 177,
+    "images": [
+      "slide_image171.jpg"
+    ],
+    "key_features": [],
+    "answers": [],
+    "thinking": []
+  }
+]
