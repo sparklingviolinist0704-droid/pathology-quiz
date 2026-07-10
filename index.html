@@ -613,11 +613,12 @@ kbd {
     <button class="chip" data-mode="random">🎲 随机</button>
     <button class="chip" data-mode="wrong" id="wrongModeChip">🔄 错题<span id="wrongBadge" style="margin-left:4px">0</span></button>
     <span class="chip-sep"></span>
-    <span style="font-size:0.78rem;color:var(--text-muted);margin-right:2px">分类:</span>
-    <button class="chip active" data-cat="all" id="catAllChip">全部</button>
-    <button class="chip" data-cat="大体标本">大体标本</button>
-    <button class="chip" data-cat="病理切片">病理切片</button>
-    <span class="chip-sep"></span>
+  </div>
+  <div class="control-bar" id="sessionBar" style="margin-bottom:22px">
+    <span style="font-size:0.78rem;color:var(--text-muted);margin-right:4px">实习:</span>
+    <button class="chip active" data-session="all">全部</button>
+  </div>
+  <div class="control-bar" style="margin-bottom:22px">
     <button class="btn btn-ghost" style="padding:5px 12px;font-size:0.76rem" onclick="clearAll()">🗑 清进度</button>
   </div>
 
@@ -722,7 +723,7 @@ kbd {
 // ── State ──
 const S = {
   mode: 'all',          // 'all' | 'random' | 'wrong'
-  cat: 'all',           // 'all' | '大体标本' | '病理切片'
+  session: 'all',       // 'all' | '实习一' | ...
   idx: 0,
   order: [],
   correct: 0,
@@ -790,7 +791,7 @@ function shuffle(a) {
 // ── Filtering ──
 function getPool() {
   let pool = [...QUESTION_BANK];
-  if (S.cat !== 'all') pool = pool.filter(q => q.category === S.cat);
+  if (S.session !== 'all') pool = pool.filter(q => q.session === S.session);
   if (S.mode === 'wrong') pool = pool.filter(q => S.wrongList.includes(q.id));
   if (S.mode === 'random') shuffle(pool);
   return pool;
@@ -818,7 +819,7 @@ function render() {
   S.labelsHidden = true;
 
   // Header
-  $('#cardCat').textContent = q.category;
+  $('#cardCat').textContent = q.session;
   $('#cardNum').textContent = `第 ${S.idx+1} / ${S.order.length} 题`;
 
   // Images
@@ -1043,7 +1044,7 @@ function updateUI() {
       const q = QUESTION_BANK.find(q => q.id === id);
       if (!q) return '';
       return `<div class="review-card" onclick="jumpTo(${id})">
-        <div class="review-card-num">#${id} · ${q.category}</div>
+        <div class="review-card-num">#${id} · ${q.session}</div>
         <div class="review-card-name">${q.name}</div>
       </div>`;
     }).join('');
@@ -1077,9 +1078,9 @@ function setMode(mode) {
   $$('#controlBar [data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
   rebuild();
 }
-function setCat(cat) {
-  S.cat = cat;
-  $$('#controlBar [data-cat]').forEach(b => b.classList.toggle('active', b.dataset.cat === cat));
+function setSession(session) {
+  S.session = session;
+  $$('#sessionBar [data-session]').forEach(b => b.classList.toggle('active', b.dataset.session === session));
   rebuild();
 }
 function rebuild() {
@@ -1090,9 +1091,9 @@ function rebuild() {
   save();
 }
 function resetFilters() {
-  S.mode = 'all'; S.cat = 'all';
+  S.mode = 'all'; S.session = 'all';
   $$('#controlBar [data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === 'all'));
-  $$('#controlBar [data-cat]').forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+  $$('#sessionBar [data-session]').forEach(b => b.classList.toggle('active', b.dataset.session === 'all'));
   rebuild();
 }
 function clearAll() {
@@ -1102,9 +1103,9 @@ function clearAll() {
   S.wrongList = [];
   S.idx = 0;
   S.submitted = false;
-  S.mode = 'all'; S.cat = 'all';
+  S.mode = 'all'; S.session = 'all';
   $$('#controlBar [data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === 'all'));
-  $$('#controlBar [data-cat]').forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+  $$('#sessionBar [data-session]').forEach(b => b.classList.toggle('active', b.dataset.session === 'all'));
   localStorage.removeItem('pq_state');
   rebuild();
   toast('进度已清除');
@@ -1134,7 +1135,7 @@ function toast(msg) {
 function save() {
   try {
     localStorage.setItem('pq_state', JSON.stringify({
-      mode: S.mode, cat: S.cat, correct: S.correct, incorrect: S.incorrect,
+      mode: S.mode, session: S.session, correct: S.correct, incorrect: S.incorrect,
       answered: [...S.answered], wrongList: S.wrongList, idx: S.idx, order: S.order
     }));
   } catch(e){}
@@ -1144,7 +1145,7 @@ function load() {
     const raw = localStorage.getItem('pq_state');
     if (!raw) return;
     const d = JSON.parse(raw);
-    S.mode = d.mode||'all'; S.cat = d.cat||'all';
+    S.mode = d.mode||'all'; S.session = d.session||'all';
     S.correct = d.correct||0; S.incorrect = d.incorrect||0;
     S.answered = new Set(d.answered||[]);
     S.wrongList = d.wrongList||[];
@@ -1159,7 +1160,7 @@ function load() {
     }
 
     $$('#controlBar [data-mode]').forEach(b => b.classList.toggle('active', b.dataset.mode === S.mode));
-    $$('#controlBar [data-cat]').forEach(b => b.classList.toggle('active', b.dataset.cat === S.cat));
+    $$('#sessionBar [data-session]').forEach(b => b.classList.toggle('active', b.dataset.session === S.session));
   } catch(e){}
 }
 
@@ -1179,11 +1180,31 @@ document.addEventListener('keydown', e => {
 $('#controlBar').addEventListener('click', e => {
   const btn = e.target.closest('[data-mode]');
   if (btn) { setMode(btn.dataset.mode); return; }
-  const cbtn = e.target.closest('[data-cat]');
-  if (cbtn) { setCat(cbtn.dataset.cat); return; }
+  const cbtn = e.target.closest('[data-session]');
+  if (cbtn) { setSession(cbtn.dataset.session); return; }
 });
 
+// ── Session Chips ──
+function buildSessionChips() {
+  const sessions = [...new Set(QUESTION_BANK.map(q => q.session))];
+  sessions.sort((a,b) => {
+    const na = parseInt(a.match(/\d+/)?.[0] || '0');
+    const nb = parseInt(b.match(/\d+/)?.[0] || '0');
+    return na - nb;
+  });
+  const bar = $('#sessionBar');
+  bar.innerHTML = '<span style="font-size:0.78rem;color:var(--text-muted);margin-right:4px">实习:</span><button class="chip active" data-session="all">全部</button>';
+  sessions.forEach(s => {
+    const chip = document.createElement('button');
+    chip.className = 'chip';
+    chip.dataset.session = s;
+    chip.textContent = s;
+    bar.appendChild(chip);
+  });
+}
+
 // ── Init ──
+buildSessionChips();
 load();
 S.order = getPool().map(q => q.id);
 render();
